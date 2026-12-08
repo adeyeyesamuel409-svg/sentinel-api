@@ -1,0 +1,2 @@
+﻿status=200
+{"allocated_mb":600,"held_seconds":5,"chunks":600}

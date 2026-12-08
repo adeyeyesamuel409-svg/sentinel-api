@@ -1,0 +1,22 @@
+﻿{
+    "status":  "success",
+    "data":  {
+                 "alerts":  [
+                                {
+                                    "labels":  {
+                                                   "alertname":  "SentinelApiDown",
+                                                   "instance":  "app:8000",
+                                                   "job":  "sentinel-api",
+                                                   "severity":  "critical"
+                                               },
+                                    "annotations":  {
+                                                        "description":  "Prometheus cannot scrape app:8000 for 1 minute.",
+                                                        "summary":  "Sentinel API is down"
+                                                    },
+                                    "state":  "firing",
+                                    "activeAt":  "2026-12-06T07:06:40.069582907Z",
+                                    "value":  "0e+00"
+                                }
+                            ]
+             }
+}

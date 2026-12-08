@@ -1,0 +1,48 @@
+﻿{
+    "status":  "success",
+    "data":  {
+                 "alerts":  [
+                                {
+                                    "labels":  {
+                                                   "alertname":  "SentinelApiDown",
+                                                   "instance":  "app:8000",
+                                                   "job":  "sentinel-api",
+                                                   "severity":  "critical"
+                                               },
+                                    "annotations":  {
+                                                        "description":  "Prometheus cannot scrape app:8000 for 1 minute.",
+                                                        "summary":  "Sentinel API is down"
+                                                    },
+                                    "state":  "firing",
+                                    "activeAt":  "2026-12-06T06:46:10.069582907Z",
+                                    "value":  "0e+00"
+                                },
+                                {
+                                    "labels":  {
+                                                   "alertname":  "HighErrorRate",
+                                                   "severity":  "warning"
+                                               },
+                                    "annotations":  {
+                                                        "description":  "5xx rate is 25% over the last 2 minutes.",
+                                                        "summary":  "High 5xx error rate"
+                                                    },
+                                    "state":  "firing",
+                                    "activeAt":  "2026-12-06T06:45:55.069582907Z",
+                                    "value":  "2.5e-01"
+                                },
+                                {
+                                    "labels":  {
+                                                   "alertname":  "HighLatencyP95",
+                                                   "severity":  "warning"
+                                               },
+                                    "annotations":  {
+                                                        "description":  "p95 latency is 6.5s.",
+                                                        "summary":  "p95 latency above 500ms"
+                                                    },
+                                    "state":  "firing",
+                                    "activeAt":  "2026-12-06T06:44:55.069582907Z",
+                                    "value":  "6.499999999999992e+00"
+                                }
+                            ]
+             }
+}

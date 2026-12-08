@@ -1,0 +1,70 @@
+﻿{
+    "timestamp_utc":  "2026-12-07T09:15:25.6222864Z",
+    "region":  "us-east-1",
+    "env":  "sentinel",
+    "stack_infra":  "sentinel-infra",
+    "stack_app":  "sentinel-app",
+    "alb_url":  "http://sentinel-alb-593454563.us-east-1.elb.amazonaws.com",
+    "image_uri":  "588170396448.dkr.ecr.us-east-1.amazonaws.com/sentinel-api:20261207031128",
+    "cluster":  "sentinel-cluster",
+    "service":  "sentinel-api",
+    "desired_count":  2,
+    "smoke_test_results":  [
+                               {
+                                   "Test":  "GET /ready",
+                                   "Result":  "PASS",
+                                   "Detail":  "first 200 within 2.5 min"
+                               },
+                               {
+                                   "Test":  "GET /health",
+                                   "Result":  "PASS",
+                                   "Detail":  ""
+                               },
+                               {
+                                   "Test":  "POST /auth/login",
+                                   "Result":  "PASS",
+                                   "Detail":  "JWT received"
+                               },
+                               {
+                                   "Test":  "GET /auth/me",
+                                   "Result":  "PASS",
+                                   "Detail":  "user=admin"
+                               },
+                               {
+                                   "Test":  "POST /api/items",
+                                   "Result":  "PASS",
+                                   "Detail":  "id=5"
+                               },
+                               {
+                                   "Test":  "GET /api/items",
+                                   "Result":  "PASS",
+                                   "Detail":  "count=1"
+                               },
+                               {
+                                   "Test":  "GET /api/items/5",
+                                   "Result":  "PASS",
+                                   "Detail":  "name=phase6-smoke"
+                               },
+                               {
+                                   "Test":  "PUT /api/items/5",
+                                   "Result":  "PASS",
+                                   "Detail":  ""
+                               },
+                               {
+                                   "Test":  "DELETE /api/items/5",
+                                   "Result":  "PASS",
+                                   "Detail":  "status=204"
+                               },
+                               {
+                                   "Test":  "GET /metrics",
+                                   "Result":  "PASS",
+                                   "Detail":  "sentinel_db_up present"
+                               },
+                               {
+                                   "Test":  "DEBUG disabled (GET /debug/error -\u003e 404)",
+                                   "Result":  "PASS",
+                                   "Detail":  "status=404"
+                               }
+                           ],
+    "smoke_test_passed":  true
+}

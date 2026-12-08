@@ -1,0 +1,587 @@
+﻿{
+    "status":  "success",
+    "data":  {
+                 "resultType":  "streams",
+                 "result":  [
+                                {
+                                    "stream":  {
+                                                   "container":  "sentinel-api-app-1",
+                                                   "detected_level":  "ERROR",
+                                                   "environment":  "local",
+                                                   "level":  "ERROR",
+                                                   "logger":  "sentinel.access",
+                                                   "service":  "sentinel-api",
+                                                   "service_name":  "sentinel-api",
+                                                   "stream":  "stdout"
+                                               },
+                                    "values":  [
+                                                   [
+                                                       "1796539820179619000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"incident-error-spike\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 0.9, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:20.179619+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539820132578000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"d716cee989474f0e8d5b637b5ccf5d3d\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.05, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:20.132578+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539820101893000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"60a16aaf64b84caeab57f1e7f0d0a98e\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.08, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:20.101893+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539820069534000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"366307c09eaa4db090cea83cebef26bb\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.15, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:20.069534+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539820038359000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"260625999bba494fb0fb00ae6ae28505\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.13, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:20.038359+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539820004757000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"91bf24acddef4be88e11aedccad207b8\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.13, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:20.004757+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819974855000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"c15ebcce221b4b689ccba92a29982edf\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.35, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.974855+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819945615000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"0b2afedc7f3c4dbca5f5cc94ecb31524\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.06, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.945615+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819915945000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"ab7dce8a9d944b96ae36bb4e00c6b46e\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.19, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.915945+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819887563000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"04fc540eb65a4d8d956e9ee716187df5\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.35, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.887563+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819857590000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"a47929bf02f94bdea627ea6a2bdd7279\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.25, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.857590+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819827903000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"629d5b90a2a7476d9d83b03020df74e3\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.01, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.827903+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819797199000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"0e7a19a3e6984659897cfdaf9ddbc722\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 0.93, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.797199+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819756552000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"a7e2fc59ba5e4b9195ef2c9b4816b11f\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 0.97, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.756552+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819727252000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"de8ca06b53d94bdd9891ad0759dadad0\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.25, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.727252+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819696536000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"a774054708804397b42772bb57ab49f6\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.5, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.696536+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819665712000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"fbdf1c44867a4013bcf5460ad9a8558a\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.21, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.665712+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819635796000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"c41b18f6476e40a89d2ecd55f47b756a\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.55, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.635796+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819600069000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"39adc5fd25a748c7807789ad2aff89fd\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.47, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.600069+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819556810000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"b19f33e20baf4f4c903d82630e828f7b\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.42, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.556810+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819492051000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"48718edbf6d64c3992575b2c1481d308\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.14, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.492051+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819456806000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"461a75b9183a4129a1796b74efca2744\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.26, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.456806+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819418891000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"f9599f4421344895bf2d7ec3590c3a62\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.37, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.418891+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819387676000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"70ef43d7b0844a9abe8de4e882d88fd3\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.41, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.387676+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819356257000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"1bb66a581ee04e0bb67d268a354d675b\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.02, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.356257+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819323512000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"93bc6c55791b4fbeb7224e9595da3e46\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.53, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.323512+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819291667000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"0e5ca75e7c8043a5a0a891c8d6a5130d\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.18, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.291667+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819259774000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"457f796742b6442288b385ab795190eb\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 2.05, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.259774+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819226196000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"1685da12d19d4a36b4793274a9b67ee7\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.05, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.226196+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819193296000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"7cf9e3633dba40a8bd0b3931c9e3edb9\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 0.94, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.193296+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819163034000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"21ab1c4716d7469c9fb579b5ddc4e4c8\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.18, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.163034+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819132732000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"471b38a5af254424b517f0e82bf543f6\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.15, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.132732+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819103524000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"46f8aace336d48b782bd19b2f200252d\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.3, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.103524+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819070937000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"b7d9d742ebb34f918ed89abf2c8fc26c\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.28, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.070937+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819038304000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"63d4f52f43944ec0852a49484a35f4c8\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.06, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.038304+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539819008313000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"b39c1820e74141d99e57cdd28b3f9378\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.46, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:19.008313+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818952042000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"7a264156edb54cba9d2c12f8ae627bf0\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.08, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.952042+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818922807000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"8637236ba83c45be91eb43ce546fc3a6\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.32, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.922807+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818893191000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"f26bfaab55a54dd28157d47fb698632a\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.02, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.893191+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818851814000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"ddcd8866c71045ae94efdf3c77045671\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.14, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.851814+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818822820000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"a1a5883f9f8b4c2b8ee608a4503c0248\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.18, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.822820+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818784999000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"3786d131bbe74696970abbd491d45551\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.18, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.784999+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818742260000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"183d247bae6740c6a832a6eb66e61252\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.3, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.742260+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818706772000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"665141b75c79443ca4aa45d327b53f84\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.4, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.706772+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818675021000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"7ac758c455d247b89ec09499eaaceddc\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.08, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.675021+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818642922000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"ff90354da221427db3333758a2f6d1eb\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.65, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.642922+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818607063000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"fb7f93bca8594955a731335c0e5e06a3\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.64, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.607063+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818576056000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"230c3c2fed274b77ba1361e2c22e72ee\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.08, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.576056+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818536864000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"b946b552837c43beab92b051640e2dbc\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 0.98, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.536864+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818507125000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"e84efec121e54bc885256609fe184420\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.17, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.507125+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818475052000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"d599b850a2f54a3c8d2961a7e41ca27a\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.72, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.475052+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654746660000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"incident-error-spike\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.06, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.746660+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654700815000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"d5221a72e9c6496bbd192a9da35ea9f6\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.02, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.700815+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654667384000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"cad58adc6fa74089af3739a839dff178\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.56, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.667384+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654626715000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"c10ca8f2f3b6488489d07b2fd8f2157a\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.09, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.626715+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654593993000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"ed656e83306048409399ce5bfc0c835f\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.25, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.593993+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654556463000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"0282a2418fd54241904df1bf46d646d1\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.33, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.556463+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654517082000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"305522ff4c764892aa700657906febc6\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.43, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.517082+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654475880000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"9081b6d61216415094d7efd376dc1d46\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.31, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.475880+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654438369000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"818881c43c3a466a870258d46e7441d7\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.24, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.438369+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654409574000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"56d0a80116314ee493a96aa1d12a29a9\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.1, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.409574+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654380092000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"d0f44860cce04bd1a7ef920d0b3aad5e\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.54, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.380092+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654349244000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"a3fccb0ba04940b3865274302efcd6d4\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 0.93, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.349244+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654320399000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"de4c0bae531d4897ab3975e4ae125e53\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.17, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.320399+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654290198000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"16bc582fe0924b15b478d22eac331acf\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 0.98, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.290198+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654257587000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"f8b14accd7dd46aa97998748eb085fc8\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.23, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.257587+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654223985000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"e06c05862bdc4913b5709739a41b9510\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.3, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.223985+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654193865000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"0d6f6a3d1c6c44198cc1de13a6a84431\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.13, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.193865+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654149092000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"082893a6a27c4c5c8bee480b23ba896d\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.27, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.149092+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654104718000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"6feb0c2feb9649ee93bdfc8ac816391d\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.3, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.104718+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654075274000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"139473783a124ad8a9a04d0e0d12cdb8\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.14, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.075274+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654044038000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"c9f7d868f14741e9a4c866a6bf4ec219\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.28, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.044038+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539654015413000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"2cda4080a75240b88735ea06ab789041\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.07, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:34.015413+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653986260000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"00f117cf43f74b83be550e2d2971b2be\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 0.89, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.986260+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653958155000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"d2897c532f17445897aa5acecc3a58cb\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.17, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.958155+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653927873000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"a52902784464438b82e4fcb9f43997d4\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.21, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.927873+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653894061000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"516b1c9f8452450f8d4669fe93474d38\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.33, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.894061+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653859869000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"9e98d00659da4802b04a98ff4c6e19cf\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 2.09, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.859869+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653799757000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"12a50e09834548c587380d3cf9593430\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.66, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.799757+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653755624000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"2a0bb6b4056c4ea79bf4a89f183491cc\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.23, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.755624+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653726472000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"b65ecf86eb8744dc9c9be425f77c2203\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.28, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.726472+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653695083000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"470402d2c53d48d68265ba74f0a2f324\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.02, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.695083+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653663336000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"df77112410c34c10a524c007314c51e2\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.39, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.663336+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653625797000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"11aac9bae75043118fd10599822c8b16\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.01, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.625797+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653584449000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"8a90c24768c8471c95d65d06bfe58202\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.62, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.584449+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653553196000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"0ce13c3af2e7499bb474fc9cbe3e39dc\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.18, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.553196+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653516711000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"c08bdcd465e74b4494970561b3e4b33f\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.51, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.516711+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539653481828000",
+                                                       "{\"message\": \"request failed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"ceef6948fabb4303a41a8c7c90a2cdc9\", \"method\": \"GET\", \"path\": \"/debug/error\", \"status\": 500, \"duration_ms\": 1.26, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:47:33.481828+00:00\", \"level\": \"ERROR\", \"logger\": \"sentinel.access\"}"
+                                                   ]
+                                               ]
+                                },
+                                {
+                                    "stream":  {
+                                                   "container":  "sentinel-api-app-1",
+                                                   "detected_level":  "INFO",
+                                                   "environment":  "local",
+                                                   "level":  "INFO",
+                                                   "logger":  "sentinel.access",
+                                                   "service":  "sentinel-api",
+                                                   "service_name":  "sentinel-api",
+                                                   "stream":  "stdout"
+                                               },
+                                    "values":  [
+                                                   [
+                                                       "1796539911517189000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"f8e3f9aad9bd4821a4223c4050e0b2f1\", \"method\": \"GET\", \"path\": \"/health\", \"status\": 200, \"duration_ms\": 0.93, \"client_ip\": \"127.0.0.1\", \"timestamp\": \"2026-12-06T06:51:51.517189+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539882714493000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"44aceb74cdc04d27aaf2dee9d1eceeac\", \"method\": \"GET\", \"path\": \"/health\", \"status\": 200, \"duration_ms\": 1.85, \"client_ip\": \"127.0.0.1\", \"timestamp\": \"2026-12-06T06:51:22.714493+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539853846751000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"48074aebaf0d471e8cdee62aa339a95c\", \"method\": \"GET\", \"path\": \"/health\", \"status\": 200, \"duration_ms\": 1.11, \"client_ip\": \"127.0.0.1\", \"timestamp\": \"2026-12-06T06:50:53.846751+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539825070416000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"fcfaaf1610aa405fbffb172e4890a64c\", \"method\": \"GET\", \"path\": \"/health\", \"status\": 200, \"duration_ms\": 1.25, \"client_ip\": \"127.0.0.1\", \"timestamp\": \"2026-12-06T06:50:25.070416+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818425334000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"c834d33d9a40427da735a963f8fa3126\", \"method\": \"GET\", \"path\": \"/ready\", \"status\": 200, \"duration_ms\": 8.91, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.425334+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539818374079000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"a234cd2c8634463796adb7708354a6de\", \"method\": \"GET\", \"path\": \"/health\", \"status\": 200, \"duration_ms\": 1.18, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:18.374079+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539817473951000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"6111dc241aa9412486de69dcb6877d79\", \"method\": \"GET\", \"path\": \"/health\", \"status\": 200, \"duration_ms\": 1.76, \"client_ip\": \"172.27.0.1\", \"timestamp\": \"2026-12-06T06:50:17.473951+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539795927455000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"2156625f13b94c188f384115dd753e17\", \"method\": \"GET\", \"path\": \"/health\", \"status\": 200, \"duration_ms\": 4.33, \"client_ip\": \"127.0.0.1\", \"timestamp\": \"2026-12-06T06:49:55.927455+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539767049933000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"785e2b168b634997a11410b76e1b4048\", \"method\": \"GET\", \"path\": \"/health\", \"status\": 200, \"duration_ms\": 3.31, \"client_ip\": \"127.0.0.1\", \"timestamp\": \"2026-12-06T06:49:27.049933+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539736521061000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"bdbe32ba37be4db986347e722bc9159b\", \"method\": \"GET\", \"path\": \"/health\", \"status\": 200, \"duration_ms\": 4.12, \"client_ip\": \"127.0.0.1\", \"timestamp\": \"2026-12-06T06:48:56.521061+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539707521385000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"9678f1e308fe44bc9018fea84f222e36\", \"method\": \"GET\", \"path\": \"/health\", \"status\": 200, \"duration_ms\": 1.8, \"client_ip\": \"127.0.0.1\", \"timestamp\": \"2026-12-06T06:48:27.521385+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ],
+                                                   [
+                                                       "1796539678519478000",
+                                                       "{\"message\": \"request completed\", \"service\": \"sentinel-api\", \"version\": \"0.1.0\", \"environment\": \"local\", \"request_id\": \"42c8d555bb9d47b586201a1274b7c974\", \"method\": \"GET\", \"path\": \"/health\", \"status\": 200, \"duration_ms\": 1.67, \"client_ip\": \"127.0.0.1\", \"timestamp\": \"2026-12-06T06:47:58.519478+00:00\", \"level\": \"INFO\", \"logger\": \"sentinel.access\"}"
+                                                   ]
+                                               ]
+                                }
+                            ],
+                 "stats":  {
+                               "summary":  {
+                                               "bytesProcessedPerSecond":  5168671,
+                                               "linesProcessedPerSecond":  14687,
+                                               "totalBytesProcessed":  54547,
+                                               "totalLinesProcessed":  155,
+                                               "execTime":  0.010553,
+                                               "queueTime":  0.000161,
+                                               "subqueries":  0,
+                                               "totalEntriesReturned":  100,
+                                               "splits":  0,
+                                               "shards":  1,
+                                               "totalPostFilterLines":  155,
+                                               "totalStructuredMetadataBytesProcessed":  1240
+                                           },
+                               "querier":  {
+                                               "store":  {
+                                                             "totalChunksRef":  0,
+                                                             "totalChunksDownloaded":  0,
+                                                             "chunksDownloadTime":  0,
+                                                             "queryReferencedStructuredMetadata":  false,
+                                                             "chunk":  {
+                                                                           "headChunkBytes":  0,
+                                                                           "headChunkLines":  0,
+                                                                           "decompressedBytes":  0,
+                                                                           "decompressedLines":  0,
+                                                                           "compressedBytes":  0,
+                                                                           "totalDuplicates":  0,
+                                                                           "postFilterLines":  0,
+                                                                           "headChunkStructuredMetadataBytes":  0,
+                                                                           "decompressedStructuredMetadataBytes":  0
+                                                                       },
+                                                             "chunkRefsFetchTime":  0,
+                                                             "congestionControlLatency":  0,
+                                                             "pipelineWrapperFilteredLines":  0
+                                                         }
+                                           },
+                               "ingester":  {
+                                                "totalReached":  1,
+                                                "totalChunksMatched":  3,
+                                                "totalBatches":  1,
+                                                "totalLinesSent":  100,
+                                                "store":  {
+                                                              "totalChunksRef":  0,
+                                                              "totalChunksDownloaded":  0,
+                                                              "chunksDownloadTime":  0,
+                                                              "queryReferencedStructuredMetadata":  false,
+                                                              "chunk":  {
+                                                                            "headChunkBytes":  54547,
+                                                                            "headChunkLines":  155,
+                                                                            "decompressedBytes":  0,
+                                                                            "decompressedLines":  0,
+                                                                            "compressedBytes":  0,
+                                                                            "totalDuplicates":  0,
+                                                                            "postFilterLines":  155,
+                                                                            "headChunkStructuredMetadataBytes":  1240,
+                                                                            "decompressedStructuredMetadataBytes":  0
+                                                                        },
+                                                              "chunkRefsFetchTime":  403253,
+                                                              "congestionControlLatency":  0,
+                                                              "pipelineWrapperFilteredLines":  0
+                                                          }
+                                            },
+                               "cache":  {
+                                             "chunk":  {
+                                                           "entriesFound":  0,
+                                                           "entriesRequested":  0,
+                                                           "entriesStored":  0,
+                                                           "bytesReceived":  0,
+                                                           "bytesSent":  0,
+                                                           "requests":  0,
+                                                           "downloadTime":  0,
+                                                           "queryLengthServed":  0
+                                                       },
+                                             "index":  {
+                                                           "entriesFound":  0,
+                                                           "entriesRequested":  0,
+                                                           "entriesStored":  0,
+                                                           "bytesReceived":  0,
+                                                           "bytesSent":  0,
+                                                           "requests":  0,
+                                                           "downloadTime":  0,
+                                                           "queryLengthServed":  0
+                                                       },
+                                             "result":  {
+                                                            "entriesFound":  0,
+                                                            "entriesRequested":  0,
+                                                            "entriesStored":  0,
+                                                            "bytesReceived":  0,
+                                                            "bytesSent":  0,
+                                                            "requests":  0,
+                                                            "downloadTime":  0,
+                                                            "queryLengthServed":  0
+                                                        },
+                                             "statsResult":  {
+                                                                 "entriesFound":  0,
+                                                                 "entriesRequested":  0,
+                                                                 "entriesStored":  0,
+                                                                 "bytesReceived":  0,
+                                                                 "bytesSent":  0,
+                                                                 "requests":  0,
+                                                                 "downloadTime":  0,
+                                                                 "queryLengthServed":  0
+                                                             },
+                                             "volumeResult":  {
+                                                                  "entriesFound":  0,
+                                                                  "entriesRequested":  0,
+                                                                  "entriesStored":  0,
+                                                                  "bytesReceived":  0,
+                                                                  "bytesSent":  0,
+                                                                  "requests":  0,
+                                                                  "downloadTime":  0,
+                                                                  "queryLengthServed":  0
+                                                              },
+                                             "seriesResult":  {
+                                                                  "entriesFound":  0,
+                                                                  "entriesRequested":  0,
+                                                                  "entriesStored":  0,
+                                                                  "bytesReceived":  0,
+                                                                  "bytesSent":  0,
+                                                                  "requests":  0,
+                                                                  "downloadTime":  0,
+                                                                  "queryLengthServed":  0
+                                                              },
+                                             "labelResult":  {
+                                                                 "entriesFound":  0,
+                                                                 "entriesRequested":  0,
+                                                                 "entriesStored":  0,
+                                                                 "bytesReceived":  0,
+                                                                 "bytesSent":  0,
+                                                                 "requests":  0,
+                                                                 "downloadTime":  0,
+                                                                 "queryLengthServed":  0
+                                                             },
+                                             "instantMetricResult":  {
+                                                                         "entriesFound":  0,
+                                                                         "entriesRequested":  0,
+                                                                         "entriesStored":  0,
+                                                                         "bytesReceived":  0,
+                                                                         "bytesSent":  0,
+                                                                         "requests":  0,
+                                                                         "downloadTime":  0,
+                                                                         "queryLengthServed":  0
+                                                                     }
+                                         },
+                               "index":  {
+                                             "totalChunks":  0,
+                                             "postFilterChunks":  0,
+                                             "shardsDuration":  0
+                                         }
+                           }
+             }
+}

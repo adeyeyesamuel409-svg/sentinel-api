@@ -1,0 +1,7 @@
+﻿2026-12-06T07:15:13.2868458Z scenario=db-outage started
+2026-12-06T07:15:14.4399270Z stopping database
+2026-12-06T07:15:24.4261015Z readiness after db stop: HTTP 503
+2026-12-06T07:16:15.4981765Z starting database
+2026-12-06T07:16:19.8949419Z readiness recovered: True
+2026-12-06T07:16:50.1327542Z DatabaseNotReady resolved: True
+2026-12-06T07:16:50.1563620Z ensuring db and app are running

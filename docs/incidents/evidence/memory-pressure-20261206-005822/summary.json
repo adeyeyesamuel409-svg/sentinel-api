@@ -1,0 +1,10 @@
+﻿{
+    "scenario":  "memory-pressure",
+    "started_at":  "2026-12-06T06:58:22.5834696Z",
+    "finished_at":  "2026-12-06T06:58:41.3162338Z",
+    "duration_seconds":  18.7,
+    "alert_fired":  null,
+    "alert_elapsed_seconds":  null,
+    "recovered":  true,
+    "evidence_dir":  "C:\\Users\\SAdey\\sentinel-api\\docs\\incidents\\evidence\\memory-pressure-20261206-005822"
+}

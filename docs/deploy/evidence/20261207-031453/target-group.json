@@ -1,0 +1,28 @@
+﻿{
+    "TargetGroups": [
+        {
+            "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e",
+            "TargetGroupName": "sentinel-api-tg",
+            "Protocol": "HTTP",
+            "Port": 8000,
+            "VpcId": "vpc-0684df8394cc866f9",
+            "HealthCheckProtocol": "HTTP",
+            "HealthCheckPort": "traffic-port",
+            "HealthCheckEnabled": true,
+            "HealthCheckIntervalSeconds": 30,
+            "HealthCheckTimeoutSeconds": 5,
+            "HealthyThresholdCount": 2,
+            "UnhealthyThresholdCount": 3,
+            "HealthCheckPath": "/ready",
+            "Matcher": {
+                "HttpCode": "200"
+            },
+            "LoadBalancerArns": [
+                "arn:aws:elasticloadbalancing:us-east-1:588170396448:loadbalancer/app/sentinel-alb/bb4da0280b341610"
+            ],
+            "TargetType": "ip",
+            "ProtocolVersion": "HTTP1",
+            "IpAddressType": "ipv4"
+        }
+    ]
+}

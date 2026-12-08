@@ -1,0 +1,107 @@
+﻿{
+    "Stacks": [
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:588170396448:stack/sentinel-infra/34e979a0-f214-11f1-b557-0affe7c8f9e7",
+            "StackName": "sentinel-infra",
+            "ChangeSetId": "arn:aws:cloudformation:us-east-1:588170396448:changeSet/awscli-cloudformation-package-deploy-1796630403/fa5d5674-2b1d-4046-9de4-a95a26a1ad25",
+            "Description": "Sentinel API Phase 6 - network and data layer (VPC, subnets, security groups, ECR, RDS). Secrets live in SSM SecureString parameters created by scripts/deploy.ps1; this template only references them.",
+            "Parameters": [
+                {
+                    "ParameterKey": "DbAllocatedStorage",
+                    "ParameterValue": "20"
+                },
+                {
+                    "ParameterKey": "VpcCidr",
+                    "ParameterValue": "10.10.0.0/16"
+                },
+                {
+                    "ParameterKey": "DbName",
+                    "ParameterValue": "sentinel"
+                },
+                {
+                    "ParameterKey": "DbInstanceClass",
+                    "ParameterValue": "db.t4g.micro"
+                },
+                {
+                    "ParameterKey": "EnvName",
+                    "ParameterValue": "sentinel"
+                },
+                {
+                    "ParameterKey": "DbUser",
+                    "ParameterValue": "sentinel"
+                }
+            ],
+            "CreationTime": "2026-12-07T08:00:02.753000+00:00",
+            "LastUpdatedTime": "2026-12-07T08:00:08.515000+00:00",
+            "RollbackConfiguration": {},
+            "StackStatus": "CREATE_COMPLETE",
+            "DisableRollback": false,
+            "NotificationARNs": [],
+            "Outputs": [
+                {
+                    "OutputKey": "PrivateSubnetIds",
+                    "OutputValue": "subnet-0ac827b65fb641b15,subnet-04cc82b0d6bd92c95",
+                    "Description": "Comma-delimited private subnets (RDS)"
+                },
+                {
+                    "OutputKey": "PublicSubnetIds",
+                    "OutputValue": "subnet-0c9d68e5d96796273,subnet-0ef2a71e463236afb",
+                    "Description": "Comma-delimited public subnets (ALB + Fargate tasks)"
+                },
+                {
+                    "OutputKey": "AppSecurityGroupId",
+                    "OutputValue": "sg-0b54cf1ca8244ce47",
+                    "Description": "Security group of the Fargate tasks"
+                },
+                {
+                    "OutputKey": "VpcId",
+                    "OutputValue": "vpc-0684df8394cc866f9",
+                    "Description": "VPC for the app stack"
+                },
+                {
+                    "OutputKey": "EcrRepositoryUri",
+                    "OutputValue": "588170396448.dkr.ecr.us-east-1.amazonaws.com/sentinel-api",
+                    "Description": "ECR repository URI (push the image here)"
+                },
+                {
+                    "OutputKey": "DatabaseUser",
+                    "OutputValue": "sentinel"
+                },
+                {
+                    "OutputKey": "DatabaseName",
+                    "OutputValue": "sentinel"
+                },
+                {
+                    "OutputKey": "AlbSecurityGroupId",
+                    "OutputValue": "sg-0108fbdf99339ff92",
+                    "Description": "Security group of the load balancer"
+                },
+                {
+                    "OutputKey": "DbSecurityGroupId",
+                    "OutputValue": "sg-04c354109e07700e3",
+                    "Description": "Security group of the database"
+                },
+                {
+                    "OutputKey": "EcrRepositoryName",
+                    "OutputValue": "sentinel-api"
+                },
+                {
+                    "OutputKey": "DatabaseEndpoint",
+                    "OutputValue": "sentinel-infra-database-kke17f7q8rno.cux0qmaqsld2.us-east-1.rds.amazonaws.com",
+                    "Description": "RDS Postgres endpoint (hostname only, no credentials)"
+                }
+            ],
+            "Tags": [],
+            "EnableTerminationProtection": false,
+            "DriftInformation": {
+                "StackDriftStatus": "NOT_CHECKED"
+            },
+            "LastOperations": [
+                {
+                    "OperationType": "CREATE_STACK",
+                    "OperationId": "bf179000-8db6-4e60-a1f6-1a5f53c1df64"
+                }
+            ]
+        }
+    ]
+}

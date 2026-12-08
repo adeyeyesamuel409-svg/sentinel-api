@@ -1,0 +1,11 @@
+﻿{
+    "scenario":  "latency-spike",
+    "started_at":  "2026-12-06T07:32:17.8736531Z",
+    "finished_at":  "2026-12-06T07:37:50.5350955Z",
+    "duration_seconds":  332.7,
+    "alert_fired":  "HighLatencyP95",
+    "alert_elapsed_seconds":  100.4,
+    "alert_resolved":  true,
+    "recovered":  null,
+    "evidence_dir":  "C:\\Users\\SAdey\\sentinel-api\\docs\\incidents\\evidence\\latency-spike-20261206-013217"
+}

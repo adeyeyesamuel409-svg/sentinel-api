@@ -1,0 +1,5 @@
+﻿2026-12-06T07:29:42.0420765Z scenario=error-spike started
+2026-12-06T07:29:43.1483366Z generating 50 errors
+2026-12-06T07:29:44.8918224Z trace request status: 500
+2026-12-06T07:31:10.4057981Z waiting for HighErrorRate to resolve
+2026-12-06T07:32:00.4932652Z HighErrorRate resolved: True

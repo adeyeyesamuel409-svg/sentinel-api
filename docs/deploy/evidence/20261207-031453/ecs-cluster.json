@@ -1,0 +1,24 @@
+﻿{
+    "clusters": [
+        {
+            "clusterArn": "arn:aws:ecs:us-east-1:588170396448:cluster/sentinel-cluster",
+            "clusterName": "sentinel-cluster",
+            "status": "ACTIVE",
+            "registeredContainerInstancesCount": 0,
+            "runningTasksCount": 2,
+            "pendingTasksCount": 0,
+            "activeServicesCount": 1,
+            "statistics": [],
+            "tags": [],
+            "settings": [
+                {
+                    "name": "containerInsights",
+                    "value": "enabled"
+                }
+            ],
+            "capacityProviders": [],
+            "defaultCapacityProviderStrategy": []
+        }
+    ],
+    "failures": []
+}

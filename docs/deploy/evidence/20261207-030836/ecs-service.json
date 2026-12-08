@@ -1,0 +1,253 @@
+﻿{
+    "services": [
+        {
+            "serviceArn": "arn:aws:ecs:us-east-1:588170396448:service/sentinel-cluster/sentinel-api",
+            "serviceName": "sentinel-api",
+            "clusterArn": "arn:aws:ecs:us-east-1:588170396448:cluster/sentinel-cluster",
+            "loadBalancers": [
+                {
+                    "targetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e",
+                    "containerName": "app",
+                    "containerPort": 8000
+                }
+            ],
+            "serviceRegistries": [],
+            "status": "ACTIVE",
+            "desiredCount": 2,
+            "runningCount": 2,
+            "pendingCount": 0,
+            "launchType": "FARGATE",
+            "platformVersion": "LATEST",
+            "platformFamily": "Linux",
+            "taskDefinition": "arn:aws:ecs:us-east-1:588170396448:task-definition/sentinel-api:5",
+            "deploymentConfiguration": {
+                "deploymentCircuitBreaker": {
+                    "enable": true,
+                    "rollback": true,
+                    "resetOnHealthyTask": true,
+                    "thresholdConfiguration": {
+                        "type": "BOUNDED_PERCENT",
+                        "value": 50
+                    }
+                },
+                "maximumPercent": 200,
+                "minimumHealthyPercent": 50,
+                "strategy": "ROLLING",
+                "bakeTimeInMinutes": 0
+            },
+            "deployments": [
+                {
+                    "id": "ecs-svc/6104508641623455307",
+                    "status": "PRIMARY",
+                    "taskDefinition": "arn:aws:ecs:us-east-1:588170396448:task-definition/sentinel-api:5",
+                    "desiredCount": 2,
+                    "pendingCount": 0,
+                    "runningCount": 2,
+                    "failedTasks": 0,
+                    "createdAt": "2026-12-07T03:05:42.188000-06:00",
+                    "updatedAt": "2026-12-07T03:08:14.375000-06:00",
+                    "launchType": "FARGATE",
+                    "platformVersion": "1.4.0",
+                    "platformFamily": "Linux",
+                    "networkConfiguration": {
+                        "awsvpcConfiguration": {
+                            "subnets": [
+                                "subnet-0ef2a71e463236afb",
+                                "subnet-0c9d68e5d96796273"
+                            ],
+                            "securityGroups": [
+                                "sg-0b54cf1ca8244ce47"
+                            ],
+                            "assignPublicIp": "ENABLED"
+                        }
+                    },
+                    "rolloutState": "COMPLETED",
+                    "rolloutStateReason": "ECS deployment ecs-svc/6104508641623455307 completed."
+                }
+            ],
+            "roleArn": "arn:aws:iam::588170396448:role/aws-service-role/ecs.amazonaws.com/AWSServiceRoleForECS",
+            "events": [
+                {
+                    "id": "aec3638b-3eb2-4da7-8809-460d289f4dd4",
+                    "createdAt": "2026-12-07T03:08:14.437000-06:00",
+                    "message": "(service sentinel-api) has reached a steady state."
+                },
+                {
+                    "id": "e2496c10-b334-4c31-8214-c50ce3bf204a",
+                    "createdAt": "2026-12-07T03:08:14.436000-06:00",
+                    "message": "(service sentinel-api) (deployment ecs-svc/6104508641623455307) deployment completed."
+                },
+                {
+                    "id": "da555bc4-f387-488c-a2a3-e8bba76ff517",
+                    "createdAt": "2026-12-07T03:07:22.978000-06:00",
+                    "message": "(service sentinel-api, taskSet ecs-svc/0308713477147738992) has begun draining connections on 1 tasks."
+                },
+                {
+                    "id": "65ad2247-2e13-4ce1-b099-8bffa423e081",
+                    "createdAt": "2026-12-07T03:07:22.972000-06:00",
+                    "message": "(service sentinel-api) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e)"
+                },
+                {
+                    "id": "ab1c540d-8590-4c25-a725-8cb4a7514d50",
+                    "createdAt": "2026-12-07T03:07:12.970000-06:00",
+                    "message": "(service sentinel-api) has stopped 1 running tasks: (task 8fa936d095c944a58670f76286074cbc)."
+                },
+                {
+                    "id": "cf40e879-0e1e-461d-8c02-16d5f49c916a",
+                    "createdAt": "2026-12-07T03:06:51.930000-06:00",
+                    "message": "(service sentinel-api) registered 1 targets in (target-group arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e)"
+                },
+                {
+                    "id": "a8c2496b-50de-4095-abb1-2542a8c7155b",
+                    "createdAt": "2026-12-07T03:06:23.241000-06:00",
+                    "message": "(service sentinel-api) has started 1 tasks: (task 4be757c6f7394936a164884f1577177c)."
+                },
+                {
+                    "id": "cc7b4a86-4d72-42a3-b0df-54fea760aeea",
+                    "createdAt": "2026-12-07T03:06:22.479000-06:00",
+                    "message": "(service sentinel-api) registered 1 targets in (target-group arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e)"
+                },
+                {
+                    "id": "be18b35e-1fca-4e06-8c56-f0960fda9237",
+                    "createdAt": "2026-12-07T03:06:10.682000-06:00",
+                    "message": "(service sentinel-api, taskSet ecs-svc/0308713477147738992) has begun draining connections on 1 tasks."
+                },
+                {
+                    "id": "599fa6b9-a4d4-4679-ab42-19b3555f51e9",
+                    "createdAt": "2026-12-07T03:06:10.676000-06:00",
+                    "message": "(service sentinel-api) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e)"
+                },
+                {
+                    "id": "7d303a34-ba53-47d5-a9f0-8a8494acbb68",
+                    "createdAt": "2026-12-07T03:06:02.370000-06:00",
+                    "message": "(service sentinel-api) has started 1 tasks: (task 13ab660716e2413e94feb80903b16525)."
+                },
+                {
+                    "id": "91ab3038-4970-4431-8fe6-7af4992fd065",
+                    "createdAt": "2026-12-07T03:06:01.511000-06:00",
+                    "message": "(service sentinel-api) has stopped 1 running tasks: (task e3134497f42d4f018e90636c144182f0)."
+                },
+                {
+                    "id": "77c0f5fc-4836-4ade-a408-3110b4bb7605",
+                    "createdAt": "2026-12-07T03:01:47.388000-06:00",
+                    "message": "(service sentinel-api) has reached a steady state."
+                },
+                {
+                    "id": "96bcfea1-f273-41e3-93e6-a374abe37eb5",
+                    "createdAt": "2026-12-07T03:01:47.387000-06:00",
+                    "message": "(service sentinel-api) (deployment ecs-svc/0308713477147738992) deployment completed."
+                },
+                {
+                    "id": "1e6b5cb2-28c5-4924-9f9c-ce037cfff745",
+                    "createdAt": "2026-12-07T03:00:55.540000-06:00",
+                    "message": "(service sentinel-api, taskSet ecs-svc/0741686094026856744) has begun draining connections on 1 tasks."
+                },
+                {
+                    "id": "161f4ce2-4b74-4b1e-bfed-621cc1c20060",
+                    "createdAt": "2026-12-07T03:00:55.535000-06:00",
+                    "message": "(service sentinel-api) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e)"
+                },
+                {
+                    "id": "3b1954ab-0dab-4ab5-a5f9-21813d64859d",
+                    "createdAt": "2026-12-07T03:00:45.624000-06:00",
+                    "message": "(service sentinel-api) has stopped 1 running tasks: (task 3dc16fb24a1e44cb846e597eadd08982)."
+                },
+                {
+                    "id": "97e97a96-35d0-4121-a36d-ae572b703a73",
+                    "createdAt": "2026-12-07T03:00:26.075000-06:00",
+                    "message": "(service sentinel-api) registered 1 targets in (target-group arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e)"
+                },
+                {
+                    "id": "4e76f536-6c9c-4c55-ac1d-b38689625bbb",
+                    "createdAt": "2026-12-07T02:59:55.642000-06:00",
+                    "message": "(service sentinel-api) has started 1 tasks: (task 8fa936d095c944a58670f76286074cbc)."
+                },
+                {
+                    "id": "2379ea77-f1a1-4a8d-9f5f-45392655996d",
+                    "createdAt": "2026-12-07T02:59:54.942000-06:00",
+                    "message": "(service sentinel-api) registered 1 targets in (target-group arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e)"
+                },
+                {
+                    "id": "d8a5e094-404e-49da-bcf6-aba66c57dac6",
+                    "createdAt": "2026-12-07T02:59:23.181000-06:00",
+                    "message": "(service sentinel-api, taskSet ecs-svc/0741686094026856744) has begun draining connections on 1 tasks."
+                },
+                {
+                    "id": "2711be8c-438a-4177-9905-aa40459910f2",
+                    "createdAt": "2026-12-07T02:59:23.177000-06:00",
+                    "message": "(service sentinel-api) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e)"
+                },
+                {
+                    "id": "b389559d-69c9-41fa-a820-fd99b9057acf",
+                    "createdAt": "2026-12-07T02:59:15.027000-06:00",
+                    "message": "(service sentinel-api) has started 1 tasks: (task e3134497f42d4f018e90636c144182f0)."
+                },
+                {
+                    "id": "9ff2d3a0-e699-48a6-94fd-0d654d4a00a1",
+                    "createdAt": "2026-12-07T02:59:14.319000-06:00",
+                    "message": "(service sentinel-api) has stopped 1 running tasks: (task acc6e1fa6b0647fb9108583591e92623)."
+                },
+                {
+                    "id": "d30216a3-44d6-422d-8fca-d21b0ec4e147",
+                    "createdAt": "2026-12-07T02:51:06.087000-06:00",
+                    "message": "(service sentinel-api) has reached a steady state."
+                },
+                {
+                    "id": "ae3a5d8c-6fc4-4729-bb8a-1327b74aee24",
+                    "createdAt": "2026-12-07T02:51:06.086000-06:00",
+                    "message": "(service sentinel-api) (deployment ecs-svc/0741686094026856744) deployment completed."
+                },
+                {
+                    "id": "0e66835c-cc3c-4aa1-8ed1-141ae589dd47",
+                    "createdAt": "2026-12-07T02:50:24.842000-06:00",
+                    "message": "(service sentinel-api) registered 1 targets in (target-group arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e)"
+                },
+                {
+                    "id": "fd323d76-307d-4c94-9b8e-89a001e2b255",
+                    "createdAt": "2026-12-07T02:50:15.692000-06:00",
+                    "message": "(service sentinel-api) has started 1 tasks: (task acc6e1fa6b0647fb9108583591e92623)."
+                },
+                {
+                    "id": "9a910a8e-60e1-48d5-881d-91eaa16f245f",
+                    "createdAt": "2026-12-07T02:49:54.497000-06:00",
+                    "message": "(service sentinel-api) has started 1 tasks: (task 3dc16fb24a1e44cb846e597eadd08982)."
+                }
+            ],
+            "createdAt": "2026-12-07T02:49:37.321000-06:00",
+            "currentServiceRevisions": [
+                {
+                    "arn": "arn:aws:ecs:us-east-1:588170396448:service-revision/sentinel-cluster/sentinel-api/6104508641623455307",
+                    "requestedTaskCount": 2,
+                    "runningTaskCount": 2,
+                    "pendingTaskCount": 0
+                }
+            ],
+            "placementConstraints": [],
+            "placementStrategy": [],
+            "networkConfiguration": {
+                "awsvpcConfiguration": {
+                    "subnets": [
+                        "subnet-0ef2a71e463236afb",
+                        "subnet-0c9d68e5d96796273"
+                    ],
+                    "securityGroups": [
+                        "sg-0b54cf1ca8244ce47"
+                    ],
+                    "assignPublicIp": "ENABLED"
+                }
+            },
+            "healthCheckGracePeriodSeconds": 60,
+            "schedulingStrategy": "REPLICA",
+            "deploymentController": {
+                "type": "ECS"
+            },
+            "createdBy": "arn:aws:iam::588170396448:user/AWSADMIN1",
+            "enableECSManagedTags": false,
+            "propagateTags": "SERVICE",
+            "enableExecuteCommand": false,
+            "availabilityZoneRebalancing": "ENABLED",
+            "resourceManagementType": "CUSTOMER"
+        }
+    ],
+    "failures": []
+}

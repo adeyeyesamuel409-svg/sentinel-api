@@ -1,0 +1,4 @@
+﻿{
+    "ready":  "{\"status\":\"ready\"}",
+    "health":  "{\"status\":\"ok\"}"
+}

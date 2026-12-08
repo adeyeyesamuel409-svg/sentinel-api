@@ -1,0 +1,22 @@
+﻿{
+    "status":  "success",
+    "data":  {
+                 "alerts":  [
+                                {
+                                    "labels":  {
+                                                   "alertname":  "SentinelApiRestarted",
+                                                   "instance":  "app:8000",
+                                                   "job":  "sentinel-api",
+                                                   "severity":  "warning"
+                                               },
+                                    "annotations":  {
+                                                        "description":  "The API process restarted in the last 2 minutes; check for OOM kill or crash.",
+                                                        "summary":  "Sentinel API restarted"
+                                                    },
+                                    "state":  "pending",
+                                    "activeAt":  "2026-12-06T07:08:10.069582907Z",
+                                    "value":  "1e+00"
+                                }
+                            ]
+             }
+}

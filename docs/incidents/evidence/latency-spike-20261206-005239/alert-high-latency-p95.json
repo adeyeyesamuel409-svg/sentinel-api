@@ -1,0 +1,13 @@
+﻿{
+    "labels":  {
+                   "alertname":  "HighLatencyP95",
+                   "severity":  "warning"
+               },
+    "annotations":  {
+                        "description":  "p95 latency is 2.226s.",
+                        "summary":  "p95 latency above 500ms"
+                    },
+    "state":  "firing",
+    "activeAt":  "2026-12-06T06:53:10.069582907Z",
+    "value":  "2.2257504831907453e+00"
+}

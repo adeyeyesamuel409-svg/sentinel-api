@@ -1,0 +1,1 @@
+﻿/sentinel/api/DATABASE_URL	/sentinel/api/DEMO_ADMIN_PASSWORD	/sentinel/api/RDS_MASTER_PASSWORD	/sentinel/api/SECRET_KEY

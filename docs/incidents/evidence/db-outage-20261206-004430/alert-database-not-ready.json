@@ -1,0 +1,15 @@
+﻿{
+    "labels":  {
+                   "alertname":  "DatabaseNotReady",
+                   "instance":  "app:8000",
+                   "job":  "sentinel-api",
+                   "severity":  "critical"
+               },
+    "annotations":  {
+                        "description":  "The /ready probe marked the database unhealthy.",
+                        "summary":  "Database is not reachable"
+                    },
+    "state":  "firing",
+    "activeAt":  "2026-12-06T06:44:55.069582907Z",
+    "value":  "0e+00"
+}

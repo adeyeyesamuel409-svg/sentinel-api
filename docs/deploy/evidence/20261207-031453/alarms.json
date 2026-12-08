@@ -1,0 +1,191 @@
+﻿{
+    "MetricAlarms": [
+        {
+            "AlarmName": "sentinel-cpu-high",
+            "AlarmArn": "arn:aws:cloudwatch:us-east-1:588170396448:alarm:sentinel-cpu-high",
+            "AlarmDescription": "Service CPU above 70% for 2 minutes (Container Insights)",
+            "AlarmConfigurationUpdatedTimestamp": "2026-12-07T02:51:12.254000-06:00",
+            "ActionsEnabled": true,
+            "OKActions": [
+                "arn:aws:sns:us-east-1:588170396448:sentinel-alarms"
+            ],
+            "AlarmActions": [
+                "arn:aws:sns:us-east-1:588170396448:sentinel-alarms"
+            ],
+            "InsufficientDataActions": [],
+            "StateValue": "OK",
+            "StateReason": "Threshold Crossed: no datapoints were received for 2 periods and 2 missing datapoints were treated as [NonBreaching].",
+            "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-12-07T08:52:25.957+0000\",\"statistic\":\"Average\",\"period\":60,\"recentDatapoints\":[],\"threshold\":70.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-07T08:49:00.000+0000\"}]}",
+            "StateUpdatedTimestamp": "2026-12-07T02:52:25.958000-06:00",
+            "MetricName": "CPUUtilization",
+            "Namespace": "AWS/ECS",
+            "Statistic": "Average",
+            "Dimensions": [
+                {
+                    "Name": "ClusterName",
+                    "Value": "sentinel-cluster"
+                },
+                {
+                    "Name": "ServiceName",
+                    "Value": "sentinel-api"
+                }
+            ],
+            "Period": 60,
+            "EvaluationPeriods": 2,
+            "Threshold": 70.0,
+            "ComparisonOperator": "GreaterThanThreshold",
+            "TreatMissingData": "notBreaching",
+            "StateTransitionedTimestamp": "2026-12-07T02:52:25.958000-06:00"
+        },
+        {
+            "AlarmName": "sentinel-latency-p95",
+            "AlarmArn": "arn:aws:cloudwatch:us-east-1:588170396448:alarm:sentinel-latency-p95",
+            "AlarmDescription": "Target p95 latency above 500ms for 2 minutes (cloud HighLatencyP95)",
+            "AlarmConfigurationUpdatedTimestamp": "2026-12-07T02:49:36.045000-06:00",
+            "ActionsEnabled": true,
+            "OKActions": [
+                "arn:aws:sns:us-east-1:588170396448:sentinel-alarms"
+            ],
+            "AlarmActions": [
+                "arn:aws:sns:us-east-1:588170396448:sentinel-alarms"
+            ],
+            "InsufficientDataActions": [],
+            "StateValue": "OK",
+            "StateReason": "Threshold Crossed: 1 datapoint was received for 2 periods and 1 missing datapoint was treated as [NonBreaching].",
+            "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-12-07T09:12:50.917+0000\",\"startDate\":\"2026-12-07T09:08:00.000+0000\",\"statistic\":\"p95\",\"period\":60,\"recentDatapoints\":[1.340453049908492],\"threshold\":0.5,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-07T09:09:00.000+0000\"}]}",
+            "StateUpdatedTimestamp": "2026-12-07T03:12:50.919000-06:00",
+            "MetricName": "TargetResponseTime",
+            "Namespace": "AWS/ApplicationELB",
+            "ExtendedStatistic": "p95",
+            "Dimensions": [
+                {
+                    "Name": "LoadBalancer",
+                    "Value": "app/sentinel-alb/bb4da0280b341610"
+                },
+                {
+                    "Name": "TargetGroup",
+                    "Value": "targetgroup/sentinel-api-tg/7cb8ac23df8f180e"
+                }
+            ],
+            "Period": 60,
+            "EvaluationPeriods": 2,
+            "Threshold": 0.5,
+            "ComparisonOperator": "GreaterThanThreshold",
+            "TreatMissingData": "notBreaching",
+            "StateTransitionedTimestamp": "2026-12-07T03:12:50.919000-06:00"
+        },
+        {
+            "AlarmName": "sentinel-memory-high",
+            "AlarmArn": "arn:aws:cloudwatch:us-east-1:588170396448:alarm:sentinel-memory-high",
+            "AlarmDescription": "Service memory above 80% for 2 minutes - warns before the OOM kill INC-005 saw locally",
+            "AlarmConfigurationUpdatedTimestamp": "2026-12-07T02:51:12.480000-06:00",
+            "ActionsEnabled": true,
+            "OKActions": [
+                "arn:aws:sns:us-east-1:588170396448:sentinel-alarms"
+            ],
+            "AlarmActions": [
+                "arn:aws:sns:us-east-1:588170396448:sentinel-alarms"
+            ],
+            "InsufficientDataActions": [],
+            "StateValue": "OK",
+            "StateReason": "Threshold Crossed: no datapoints were received for 2 periods and 2 missing datapoints were treated as [NonBreaching].",
+            "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-12-07T08:52:11.158+0000\",\"statistic\":\"Average\",\"period\":60,\"recentDatapoints\":[],\"threshold\":80.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-07T08:49:00.000+0000\"}]}",
+            "StateUpdatedTimestamp": "2026-12-07T02:52:11.160000-06:00",
+            "MetricName": "MemoryUtilization",
+            "Namespace": "AWS/ECS",
+            "Statistic": "Average",
+            "Dimensions": [
+                {
+                    "Name": "ClusterName",
+                    "Value": "sentinel-cluster"
+                },
+                {
+                    "Name": "ServiceName",
+                    "Value": "sentinel-api"
+                }
+            ],
+            "Period": 60,
+            "EvaluationPeriods": 2,
+            "Threshold": 80.0,
+            "ComparisonOperator": "GreaterThanThreshold",
+            "TreatMissingData": "notBreaching",
+            "StateTransitionedTimestamp": "2026-12-07T02:52:11.160000-06:00"
+        },
+        {
+            "AlarmName": "sentinel-target-5xx",
+            "AlarmArn": "arn:aws:cloudwatch:us-east-1:588170396448:alarm:sentinel-target-5xx",
+            "AlarmDescription": "5 or more 5xx responses from targets in one minute (cloud HighErrorRate)",
+            "AlarmConfigurationUpdatedTimestamp": "2026-12-07T02:49:36.085000-06:00",
+            "ActionsEnabled": true,
+            "OKActions": [
+                "arn:aws:sns:us-east-1:588170396448:sentinel-alarms"
+            ],
+            "AlarmActions": [
+                "arn:aws:sns:us-east-1:588170396448:sentinel-alarms"
+            ],
+            "InsufficientDataActions": [],
+            "StateValue": "OK",
+            "StateReason": "Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].",
+            "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-12-07T08:49:52.253+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":5.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-07T08:46:00.000+0000\"}]}",
+            "StateUpdatedTimestamp": "2026-12-07T02:49:52.256000-06:00",
+            "MetricName": "HTTPCode_Target_5XX_Count",
+            "Namespace": "AWS/ApplicationELB",
+            "Statistic": "Sum",
+            "Dimensions": [
+                {
+                    "Name": "LoadBalancer",
+                    "Value": "app/sentinel-alb/bb4da0280b341610"
+                },
+                {
+                    "Name": "TargetGroup",
+                    "Value": "targetgroup/sentinel-api-tg/7cb8ac23df8f180e"
+                }
+            ],
+            "Period": 60,
+            "EvaluationPeriods": 1,
+            "Threshold": 5.0,
+            "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+            "TreatMissingData": "notBreaching",
+            "StateTransitionedTimestamp": "2026-12-07T02:49:52.256000-06:00"
+        },
+        {
+            "AlarmName": "sentinel-unhealthy-hosts",
+            "AlarmArn": "arn:aws:cloudwatch:us-east-1:588170396448:alarm:sentinel-unhealthy-hosts",
+            "AlarmDescription": "A target failed /ready for 1 minute (cloud equivalent of SentinelApiDown/DatabaseNotReady)",
+            "AlarmConfigurationUpdatedTimestamp": "2026-12-07T02:49:35.992000-06:00",
+            "ActionsEnabled": true,
+            "OKActions": [
+                "arn:aws:sns:us-east-1:588170396448:sentinel-alarms"
+            ],
+            "AlarmActions": [
+                "arn:aws:sns:us-east-1:588170396448:sentinel-alarms"
+            ],
+            "InsufficientDataActions": [],
+            "StateValue": "OK",
+            "StateReason": "Threshold Crossed: no datapoints were received for 2 periods and 2 missing datapoints were treated as [NonBreaching].",
+            "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-12-07T08:51:01.440+0000\",\"statistic\":\"Average\",\"period\":60,\"recentDatapoints\":[],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-07T08:48:00.000+0000\"}]}",
+            "StateUpdatedTimestamp": "2026-12-07T02:51:01.442000-06:00",
+            "MetricName": "UnHealthyHostCount",
+            "Namespace": "AWS/ApplicationELB",
+            "Statistic": "Average",
+            "Dimensions": [
+                {
+                    "Name": "LoadBalancer",
+                    "Value": "app/sentinel-alb/bb4da0280b341610"
+                },
+                {
+                    "Name": "TargetGroup",
+                    "Value": "targetgroup/sentinel-api-tg/7cb8ac23df8f180e"
+                }
+            ],
+            "Period": 60,
+            "EvaluationPeriods": 2,
+            "Threshold": 1.0,
+            "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+            "TreatMissingData": "notBreaching",
+            "StateTransitionedTimestamp": "2026-12-07T02:51:01.442000-06:00"
+        }
+    ],
+    "CompositeAlarms": [],
+    "LogAlarms": []
+}

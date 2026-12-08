@@ -1,0 +1,54 @@
+groups:
+  - name: sentinel-api
+    rules:
+      - alert: SentinelApiDown
+        expr: up{job="sentinel-api"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Sentinel API is down"
+          description: "Prometheus cannot scrape {{ $labels.instance }} for 1 minute."
+
+      - alert: SentinelApiRestarted
+        expr: changes(process_start_time_seconds{job="sentinel-api"}[2m]) > 0
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Sentinel API restarted"
+          description: "The API process restarted in the last 2 minutes; check for OOM kill or crash."
+
+      - alert: HighErrorRate
+        expr: |
+          sum(rate(http_requests_total{job="sentinel-api",status=~"5..",path!~"/health|/ready|/metrics"}[2m]))
+            /
+          clamp_min(sum(rate(http_requests_total{job="sentinel-api",path!~"/health|/ready|/metrics"}[2m])), 0.001)
+          > 0.05
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High 5xx error rate"
+          description: "5xx rate is {{ $value | humanizePercentage }} over the last 2 minutes."
+
+      - alert: HighLatencyP95
+        expr: |
+          histogram_quantile(0.95,
+            sum(rate(http_request_duration_seconds_bucket{job="sentinel-api",path!~"/health|/ready|/metrics"}[5m])) by (le)
+          ) > 0.5
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "p95 latency above 500ms"
+          description: "p95 latency is {{ $value | humanizeDuration }}."
+
+      - alert: DatabaseNotReady
+        expr: sentinel_db_up{job="sentinel-api"} == 0
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Database is not reachable"
+          description: "The /ready probe marked the database unhealthy."

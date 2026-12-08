@@ -1,0 +1,20 @@
+﻿{
+    "status":  "success",
+    "data":  {
+                 "alerts":  [
+                                {
+                                    "labels":  {
+                                                   "alertname":  "HighErrorRate",
+                                                   "severity":  "warning"
+                                               },
+                                    "annotations":  {
+                                                        "description":  "5xx rate is 100% over the last 2 minutes.",
+                                                        "summary":  "High 5xx error rate"
+                                                    },
+                                    "state":  "firing",
+                                    "activeAt":  "2026-12-06T07:29:55.069582907Z",
+                                    "value":  "1e+00"
+                                }
+                            ]
+             }
+}

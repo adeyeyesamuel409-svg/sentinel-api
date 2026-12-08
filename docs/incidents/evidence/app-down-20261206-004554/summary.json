@@ -1,0 +1,10 @@
+﻿{
+    "scenario":  "app-down",
+    "started_at":  "2026-12-06T06:45:54.3597543Z",
+    "finished_at":  "2026-12-06T06:47:28.9306619Z",
+    "duration_seconds":  94.6,
+    "alert_fired":  "SentinelApiDown",
+    "alert_elapsed_seconds":  85.4,
+    "recovered":  true,
+    "evidence_dir":  "C:\\Users\\SAdey\\sentinel-api\\docs\\incidents\\evidence\\app-down-20261206-004554"
+}

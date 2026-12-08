@@ -1,0 +1,10 @@
+﻿{
+    "scenario":  "error-spike",
+    "started_at":  "2026-12-06T06:47:32.2330357Z",
+    "finished_at":  "2026-12-06T06:49:45.5659577Z",
+    "duration_seconds":  133.3,
+    "alert_fired":  "HighErrorRate",
+    "alert_elapsed_seconds":  0,
+    "recovered":  null,
+    "evidence_dir":  "C:\\Users\\SAdey\\sentinel-api\\docs\\incidents\\evidence\\error-spike-20261206-004732"
+}

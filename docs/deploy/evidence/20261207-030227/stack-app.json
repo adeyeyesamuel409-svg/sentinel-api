@@ -1,0 +1,108 @@
+﻿{
+    "Stacks": [
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:588170396448:stack/sentinel-app/d046ac00-f21a-11f1-8aa0-12fff20482bb",
+            "StackName": "sentinel-app",
+            "ChangeSetId": "arn:aws:cloudformation:us-east-1:588170396448:changeSet/awscli-cloudformation-package-deploy-1796633923/463f47f0-4275-4aab-ad16-80314eeec8e1",
+            "Description": "Sentinel API Phase 6 - compute layer (CloudWatch logs, IAM roles, ECS Fargate, ALB, alarms)",
+            "Parameters": [
+                {
+                    "ParameterKey": "PublicSubnetIds",
+                    "ParameterValue": "subnet-0c9d68e5d96796273,subnet-0ef2a71e463236afb"
+                },
+                {
+                    "ParameterKey": "AppSecurityGroupId",
+                    "ParameterValue": "sg-0b54cf1ca8244ce47"
+                },
+                {
+                    "ParameterKey": "VpcId",
+                    "ParameterValue": "vpc-0684df8394cc866f9"
+                },
+                {
+                    "ParameterKey": "SecretKeyParameterName",
+                    "ParameterValue": "/sentinel/api/SECRET_KEY"
+                },
+                {
+                    "ParameterKey": "DatabaseUrlParameterName",
+                    "ParameterValue": "/sentinel/api/DATABASE_URL"
+                },
+                {
+                    "ParameterKey": "EcrImageUri",
+                    "ParameterValue": "588170396448.dkr.ecr.us-east-1.amazonaws.com/sentinel-api:20261207025831"
+                },
+                {
+                    "ParameterKey": "DemoAdminPasswordParameterName",
+                    "ParameterValue": "/sentinel/api/DEMO_ADMIN_PASSWORD"
+                },
+                {
+                    "ParameterKey": "AlarmEmail",
+                    "ParameterValue": ""
+                },
+                {
+                    "ParameterKey": "AlbSecurityGroupId",
+                    "ParameterValue": "sg-0108fbdf99339ff92"
+                },
+                {
+                    "ParameterKey": "EnvName",
+                    "ParameterValue": "sentinel"
+                }
+            ],
+            "CreationTime": "2026-12-07T08:47:20.323000+00:00",
+            "LastUpdatedTime": "2026-12-07T08:58:54.146000+00:00",
+            "RollbackConfiguration": {},
+            "StackStatus": "UPDATE_COMPLETE",
+            "DisableRollback": false,
+            "NotificationARNs": [],
+            "Capabilities": [
+                "CAPABILITY_NAMED_IAM"
+            ],
+            "Outputs": [
+                {
+                    "OutputKey": "TargetGroupArn",
+                    "OutputValue": "arn:aws:elasticloadbalancing:us-east-1:588170396448:targetgroup/sentinel-api-tg/7cb8ac23df8f180e"
+                },
+                {
+                    "OutputKey": "AlbUrl",
+                    "OutputValue": "http://sentinel-alb-593454563.us-east-1.elb.amazonaws.com",
+                    "Description": "Base URL of the deployed API"
+                },
+                {
+                    "OutputKey": "AlbDnsName",
+                    "OutputValue": "sentinel-alb-593454563.us-east-1.elb.amazonaws.com",
+                    "Description": "Public entry point of the API"
+                },
+                {
+                    "OutputKey": "ServiceName",
+                    "OutputValue": "sentinel-api"
+                },
+                {
+                    "OutputKey": "ClusterName",
+                    "OutputValue": "sentinel-cluster"
+                },
+                {
+                    "OutputKey": "LogGroupName",
+                    "OutputValue": "/aws/ecs/sentinel-api"
+                },
+                {
+                    "OutputKey": "TaskDefinitionArn",
+                    "OutputValue": "arn:aws:ecs:us-east-1:588170396448:task-definition/sentinel-api:4"
+                },
+                {
+                    "OutputKey": "AlarmTopicArn",
+                    "OutputValue": "arn:aws:sns:us-east-1:588170396448:sentinel-alarms"
+                }
+            ],
+            "Tags": [],
+            "EnableTerminationProtection": false,
+            "DriftInformation": {
+                "StackDriftStatus": "NOT_CHECKED"
+            },
+            "LastOperations": [
+                {
+                    "OperationType": "UPDATE_STACK",
+                    "OperationId": "a2555020-6e97-4f3b-a6a2-8d3bbaf93078"
+                }
+            ]
+        }
+    ]
+}

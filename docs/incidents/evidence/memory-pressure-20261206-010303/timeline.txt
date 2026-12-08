@@ -1,0 +1,4 @@
+﻿2026-12-06T07:03:03.2303082Z scenario=memory-pressure started
+2026-12-06T07:03:04.7006712Z allocating 1200 MB (app limit is 512 MB, swap limit 1 GB)
+2026-12-06T07:03:06.6909680Z memory request returned HTTP 0
+2026-12-06T07:03:13.6756135Z readiness recovered: True

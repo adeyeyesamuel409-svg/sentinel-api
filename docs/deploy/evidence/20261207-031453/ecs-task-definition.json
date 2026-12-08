@@ -1,0 +1,120 @@
+﻿{
+    "taskDefinition": {
+        "taskDefinitionArn": "arn:aws:ecs:us-east-1:588170396448:task-definition/sentinel-api:6",
+        "containerDefinitions": [
+            {
+                "name": "app",
+                "image": "588170396448.dkr.ecr.us-east-1.amazonaws.com/sentinel-api:20261207031128",
+                "cpu": 0,
+                "links": [],
+                "portMappings": [
+                    {
+                        "containerPort": 8000,
+                        "hostPort": 8000,
+                        "protocol": "tcp"
+                    }
+                ],
+                "essential": true,
+                "entryPoint": [],
+                "command": [],
+                "environment": [
+                    {
+                        "name": "DEBUG",
+                        "value": "false"
+                    },
+                    {
+                        "name": "ENVIRONMENT",
+                        "value": "aws"
+                    }
+                ],
+                "environmentFiles": [],
+                "mountPoints": [],
+                "volumesFrom": [],
+                "secrets": [
+                    {
+                        "name": "DATABASE_URL",
+                        "valueFrom": "arn:aws:ssm:us-east-1:588170396448:parameter/sentinel/api/DATABASE_URL"
+                    },
+                    {
+                        "name": "SECRET_KEY",
+                        "valueFrom": "arn:aws:ssm:us-east-1:588170396448:parameter/sentinel/api/SECRET_KEY"
+                    },
+                    {
+                        "name": "DEMO_ADMIN_PASSWORD",
+                        "valueFrom": "arn:aws:ssm:us-east-1:588170396448:parameter/sentinel/api/DEMO_ADMIN_PASSWORD"
+                    }
+                ],
+                "dnsServers": [],
+                "dnsSearchDomains": [],
+                "extraHosts": [],
+                "dockerSecurityOptions": [],
+                "dockerLabels": {},
+                "ulimits": [],
+                "logConfiguration": {
+                    "logDriver": "awslogs",
+                    "options": {
+                        "awslogs-group": "/aws/ecs/sentinel-api",
+                        "awslogs-region": "us-east-1",
+                        "awslogs-stream-prefix": "sentinel"
+                    },
+                    "secretOptions": []
+                },
+                "systemControls": [],
+                "credentialSpecs": []
+            }
+        ],
+        "family": "sentinel-api",
+        "taskRoleArn": "arn:aws:iam::588170396448:role/sentinel-task",
+        "executionRoleArn": "arn:aws:iam::588170396448:role/sentinel-task-execution",
+        "networkMode": "awsvpc",
+        "revision": 6,
+        "volumes": [],
+        "status": "ACTIVE",
+        "requiresAttributes": [
+            {
+                "name": "com.amazonaws.ecs.capability.logging-driver.awslogs"
+            },
+            {
+                "name": "ecs.capability.execution-role-awslogs"
+            },
+            {
+                "name": "com.amazonaws.ecs.capability.ecr-auth"
+            },
+            {
+                "name": "com.amazonaws.ecs.capability.docker-remote-api.1.19"
+            },
+            {
+                "name": "com.amazonaws.ecs.capability.docker-remote-api.1.17"
+            },
+            {
+                "name": "com.amazonaws.ecs.capability.task-iam-role"
+            },
+            {
+                "name": "ecs.capability.execution-role-ecr-pull"
+            },
+            {
+                "name": "ecs.capability.secrets.ssm.environment-variables"
+            },
+            {
+                "name": "com.amazonaws.ecs.capability.docker-remote-api.1.18"
+            },
+            {
+                "name": "ecs.capability.task-eni"
+            }
+        ],
+        "placementConstraints": [],
+        "compatibilities": [
+            "EC2",
+            "FARGATE",
+            "MANAGED_INSTANCES"
+        ],
+        "requiresCompatibilities": [
+            "FARGATE"
+        ],
+        "cpu": "256",
+        "memory": "512",
+        "registeredAt": "2026-12-07T03:11:55.612000-06:00",
+        "registeredBy": "arn:aws:iam::588170396448:user/AWSADMIN1"
+    },
+    "tags": []
+}

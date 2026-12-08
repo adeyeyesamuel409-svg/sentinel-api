@@ -1,0 +1,349 @@
+﻿[
+    {
+        "Id": "0fccc948a79e3a4a434fb92b000e01380d152fdda33b2ba522c8ad74862b3a84",
+        "Created": "2026-12-06T07:00:43.752234162Z",
+        "Path": "python",
+        "Args": [
+            "-m",
+            "uvicorn",
+            "app.main:app",
+            "--host",
+            "0.0.0.0",
+            "--port",
+            "8000",
+            "--no-access-log"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 1779604,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-06T07:03:07.472982825Z",
+            "FinishedAt": "2026-12-06T07:03:06.96441981Z",
+            "Health": {
+                "Status": "starting",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-06T07:00:50.480883694Z",
+                        "End": "2026-12-06T07:00:50.949240843Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-06T07:01:19.289080962Z",
+                        "End": "2026-12-06T07:01:19.718582634Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-06T07:01:48.123491121Z",
+                        "End": "2026-12-06T07:01:48.513027666Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-06T07:02:16.857777124Z",
+                        "End": "2026-12-06T07:02:17.497673491Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-06T07:02:45.867693449Z",
+                        "End": "2026-12-06T07:02:46.390501854Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:d82b8a8d23c9398dcfcbd0d032ef5be0c316caa65941aa94f505754c6b7775de",
+        "ResolvConfPath": "/var/lib/docker/containers/0fccc948a79e3a4a434fb92b000e01380d152fdda33b2ba522c8ad74862b3a84/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/0fccc948a79e3a4a434fb92b000e01380d152fdda33b2ba522c8ad74862b3a84/hostname",
+        "HostsPath": "/var/lib/docker/containers/0fccc948a79e3a4a434fb92b000e01380d152fdda33b2ba522c8ad74862b3a84/hosts",
+        "LogPath": "/var/lib/docker/containers/0fccc948a79e3a4a434fb92b000e01380d152fdda33b2ba522c8ad74862b3a84/0fccc948a79e3a4a434fb92b000e01380d152fdda33b2ba522c8ad74862b3a84-json.log",
+        "Name": "/sentinel-api-app-1",
+        "RestartCount": 1,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": [
+            "d5d30a0be9f0c681d04ef6be8d5931e694a00619e565e22466a969707391fdb4"
+        ],
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {
+                    "max-file": "3",
+                    "max-size": "10m"
+                }
+            },
+            "NetworkMode": "sentinel-api_backend",
+            "PortBindings": {
+                "8000/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "8000"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": [
+                "ALL"
+            ],
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": true,
+            "SecurityOpt": [
+                "no-new-privileges:true"
+            ],
+            "Tmpfs": {
+                "/tmp": "rw,noexec,nosuid,size=64m"
+            },
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 536870912,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 1073741824,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": 256,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ],
+            "Init": true
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "0fccc948a79e",
+            "Domainname": "",
+            "User": "appuser",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "8000/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "POSTGRES_USER=sentinel",
+                "DEMO_ADMIN_USERNAME=admin",
+                "SECRET_KEY=dev-only-change-me",
+                "ACCESS_TOKEN_EXPIRE_MINUTES=60",
+                "DEBUG=true",
+                "POSTGRES_PASSWORD=sentinel_local_password",
+                "DATABASE_URL=postgresql+psycopg2://sentinel:sentinel_local_password@db:5432/sentinel",
+                "DEMO_ADMIN_PASSWORD=changeme",
+                "POSTGRES_DB=sentinel",
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "PYTHONPATH=/opt/deps",
+                "HOME=/tmp"
+            ],
+            "Cmd": [
+                "python",
+                "-m",
+                "uvicorn",
+                "app.main:app",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8000",
+                "--no-access-log"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "python",
+                    "-c",
+                    "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).status == 200 else 1)"
+                ],
+                "Interval": 30000000000,
+                "Timeout": 3000000000,
+                "StartPeriod": 15000000000,
+                "Retries": 3
+            },
+            "Image": "sentinel-api-app",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "f546800165e72677af54e6d27d5441f11b981ecf044e97f40bd16b220883e365",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "db:service_healthy:false",
+                "com.docker.compose.image": "sha256:10a926a16a8b22c496d7d9cf95c06690d17abeb7b09da19df719a87f3cf4bb8b",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "sentinel-api",
+                "com.docker.compose.project.config_files": "C:\\Users\\SAdey\\sentinel-api\\docker-compose.yml",
+                "com.docker.compose.project.working_dir": "C:\\Users\\SAdey\\sentinel-api",
+                "com.docker.compose.replace": "app-1",
+                "com.docker.compose.service": "app",
+                "com.docker.compose.version": "5.7.1"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "0d59c4d3b667d52e41baa1e525a01296124fcfa6db59a6fdd8c1cb503f28c220",
+            "SandboxKey": "/var/run/docker/netns/0d59c4d3b667",
+            "Ports": {
+                "8000/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "8000"
+                    },
+                    {
+                        "HostIp": "::",
+                        "HostPort": "8000"
+                    }
+                ]
+            },
+            "Networks": {
+                "sentinel-api_backend": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "sentinel-api-app-1",
+                        "app"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "4b67f4f4a5c4c80ce0c72634deea9cca45bf6142f935a0e4c6f19c65846041d8",
+                    "EndpointID": "3a02e2888143dc0d26e12a24df5adecae3f4cc369f73881045eec8317b50d24e",
+                    "Gateway": "",
+                    "IPAddress": "172.28.0.3",
+                    "MacAddress": "46:60:40:95:2c:1b",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "sentinel-api-app-1",
+                        "app",
+                        "0fccc948a79e"
+                    ]
+                },
+                "sentinel-api_frontend": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "sentinel-api-app-1",
+                        "app"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "b76068d76b5043ace430e3e303b10c448ce5da40724466d7956f28e2a63b0bb2",
+                    "EndpointID": "bce425de96eb15dc46bcf58320a069d5249a09a46a6938c52ae6e1173153d00a",
+                    "Gateway": "172.27.0.1",
+                    "IPAddress": "172.27.0.2",
+                    "MacAddress": "be:45:94:cc:23:4b",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "sentinel-api-app-1",
+                        "app",
+                        "0fccc948a79e"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:10a926a16a8b22c496d7d9cf95c06690d17abeb7b09da19df719a87f3cf4bb8b",
+            "size": 2192,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

@@ -1,0 +1,134 @@
+﻿{
+    "status":  "success",
+    "data":  {
+                 "groups":  [
+                                {
+                                    "name":  "sentinel-api",
+                                    "file":  "/etc/prometheus/alerts.yml",
+                                    "rules":  [
+                                                  {
+                                                      "state":  "inactive",
+                                                      "name":  "SentinelApiDown",
+                                                      "query":  "up{job=\"sentinel-api\"} == 0",
+                                                      "duration":  60,
+                                                      "keepFiringFor":  0,
+                                                      "labels":  {
+                                                                     "severity":  "critical"
+                                                                 },
+                                                      "annotations":  {
+                                                                          "description":  "Prometheus cannot scrape {{ $labels.instance }} for 1 minute.",
+                                                                          "summary":  "Sentinel API is down"
+                                                                      },
+                                                      "alerts":  [
+
+                                                                 ],
+                                                      "health":  "ok",
+                                                      "evaluationTime":  0.000391501,
+                                                      "lastEvaluation":  "2026-12-06T07:34:26.965954698Z",
+                                                      "type":  "alerting"
+                                                  },
+                                                  {
+                                                      "state":  "inactive",
+                                                      "name":  "SentinelApiRestarted",
+                                                      "query":  "changes(process_start_time_seconds{job=\"sentinel-api\"}[2m]) \u003e 0",
+                                                      "duration":  30,
+                                                      "keepFiringFor":  0,
+                                                      "labels":  {
+                                                                     "severity":  "warning"
+                                                                 },
+                                                      "annotations":  {
+                                                                          "description":  "The API process restarted in the last 2 minutes; check for OOM kill or crash.",
+                                                                          "summary":  "Sentinel API restarted"
+                                                                      },
+                                                      "alerts":  [
+
+                                                                 ],
+                                                      "health":  "ok",
+                                                      "evaluationTime":  0.000195836,
+                                                      "lastEvaluation":  "2026-12-06T07:34:26.966350052Z",
+                                                      "type":  "alerting"
+                                                  },
+                                                  {
+                                                      "state":  "inactive",
+                                                      "name":  "HighErrorRate",
+                                                      "query":  "sum(rate(http_requests_total{job=\"sentinel-api\",path!~\"/health|/ready|/metrics\",status=~\"5..\"}[2m])) / clamp_min(sum(rate(http_requests_total{job=\"sentinel-api\",path!~\"/health|/ready|/metrics\"}[2m])), 0.001) \u003e 0.05",
+                                                      "duration":  60,
+                                                      "keepFiringFor":  0,
+                                                      "labels":  {
+                                                                     "severity":  "warning"
+                                                                 },
+                                                      "annotations":  {
+                                                                          "description":  "5xx rate is {{ $value | humanizePercentage }} over the last 2 minutes.",
+                                                                          "summary":  "High 5xx error rate"
+                                                                      },
+                                                      "alerts":  [
+
+                                                                 ],
+                                                      "health":  "ok",
+                                                      "evaluationTime":  0.00091587,
+                                                      "lastEvaluation":  "2026-12-06T07:34:26.966548533Z",
+                                                      "type":  "alerting"
+                                                  },
+                                                  {
+                                                      "state":  "firing",
+                                                      "name":  "HighLatencyP95",
+                                                      "query":  "histogram_quantile(0.95, sum by (le) (rate(http_request_duration_seconds_bucket{job=\"sentinel-api\",path!~\"/health|/ready|/metrics\"}[5m]))) \u003e 0.5",
+                                                      "duration":  120,
+                                                      "keepFiringFor":  0,
+                                                      "labels":  {
+                                                                     "severity":  "warning"
+                                                                 },
+                                                      "annotations":  {
+                                                                          "description":  "p95 latency is {{ $value | humanizeDuration }}.",
+                                                                          "summary":  "p95 latency above 500ms"
+                                                                      },
+                                                      "alerts":  [
+                                                                     {
+                                                                         "labels":  {
+                                                                                        "alertname":  "HighLatencyP95",
+                                                                                        "severity":  "warning"
+                                                                                    },
+                                                                         "annotations":  {
+                                                                                             "description":  "p95 latency is 2.297s.",
+                                                                                             "summary":  "p95 latency above 500ms"
+                                                                                         },
+                                                                         "state":  "firing",
+                                                                         "activeAt":  "2026-12-06T07:32:25.069582907Z",
+                                                                         "value":  "2.2975e+00"
+                                                                     }
+                                                                 ],
+                                                      "health":  "ok",
+                                                      "evaluationTime":  0.001412418,
+                                                      "lastEvaluation":  "2026-12-06T07:34:26.967467716Z",
+                                                      "type":  "alerting"
+                                                  },
+                                                  {
+                                                      "state":  "inactive",
+                                                      "name":  "DatabaseNotReady",
+                                                      "query":  "sentinel_db_up{job=\"sentinel-api\"} == 0",
+                                                      "duration":  30,
+                                                      "keepFiringFor":  0,
+                                                      "labels":  {
+                                                                     "severity":  "critical"
+                                                                 },
+                                                      "annotations":  {
+                                                                          "description":  "The /ready probe marked the database unhealthy.",
+                                                                          "summary":  "Database is not reachable"
+                                                                      },
+                                                      "alerts":  [
+
+                                                                 ],
+                                                      "health":  "ok",
+                                                      "evaluationTime":  0.000147927,
+                                                      "lastEvaluation":  "2026-12-06T07:34:26.968885796Z",
+                                                      "type":  "alerting"
+                                                  }
+                                              ],
+                                    "interval":  15,
+                                    "limit":  0,
+                                    "evaluationTime":  0.003141082,
+                                    "lastEvaluation":  "2026-12-06T07:34:26.965898302Z"
+                                }
+                            ]
+             }
+}

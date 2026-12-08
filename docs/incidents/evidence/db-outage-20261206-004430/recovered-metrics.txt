@@ -1,0 +1,242 @@
+﻿# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 718.0
+python_gc_objects_collected_total{generation="1"} 390.0
+python_gc_objects_collected_total{generation="2"} 0.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 1199.0
+python_gc_collections_total{generation="1"} 109.0
+python_gc_collections_total{generation="2"} 3.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="16",version="3.12.16"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 3.02616576e+08
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 9.3085696e+07
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79644842502e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 64.79
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 16.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1.048576e+06
+# HELP http_requests_total Total HTTP requests.
+# TYPE http_requests_total counter
+http_requests_total{method="GET",path="/health",status="200"} 567.0
+http_requests_total{method="GET",path="/debug/error",status="500"} 2.0
+http_requests_total{method="GET",path="/ready",status="200"} 5.0
+http_requests_total{method="POST",path="/api/items",status="201"} 1.0
+http_requests_total{method="GET",path="/api/items/{item_id}",status="200"} 1.0
+http_requests_total{method="PUT",path="/api/items/{item_id}",status="200"} 1.0
+http_requests_total{method="GET",path="/api/items",status="200"} 3.0
+http_requests_total{method="DELETE",path="/api/items/{item_id}",status="204"} 1.0
+http_requests_total{method="GET",path="/api/items/{item_id}",status="404"} 2.0
+http_requests_total{method="POST",path="/auth/login",status="200"} 1.0
+http_requests_total{method="GET",path="/auth/me",status="200"} 1.0
+http_requests_total{method="GET",path="/debug/latency",status="200"} 1.0
+http_requests_total{method="GET",path="/ready",status="503"} 2.0
+# HELP http_requests_created Total HTTP requests.
+# TYPE http_requests_created gauge
+http_requests_created{method="GET",path="/health",status="200"} 1.7964484316923068e+09
+http_requests_created{method="GET",path="/debug/error",status="500"} 1.7964484413074977e+09
+http_requests_created{method="GET",path="/ready",status="200"} 1.7964491736363661e+09
+http_requests_created{method="POST",path="/api/items",status="201"} 1.7964491816347723e+09
+http_requests_created{method="GET",path="/api/items/{item_id}",status="200"} 1.7964491830970802e+09
+http_requests_created{method="PUT",path="/api/items/{item_id}",status="200"} 1.7964491842437496e+09
+http_requests_created{method="GET",path="/api/items",status="200"} 1.796449185585943e+09
+http_requests_created{method="DELETE",path="/api/items/{item_id}",status="204"} 1.7964491867175012e+09
+http_requests_created{method="GET",path="/api/items/{item_id}",status="404"} 1.7964491878303196e+09
+http_requests_created{method="POST",path="/auth/login",status="200"} 1.7964491948208818e+09
+http_requests_created{method="GET",path="/auth/me",status="200"} 1.7964491961098347e+09
+http_requests_created{method="GET",path="/debug/latency",status="200"} 1.7964492040691245e+09
+http_requests_created{method="GET",path="/ready",status="503"} 1.7965394829280574e+09
+# HELP http_request_duration_seconds HTTP request latency in seconds.
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{le="0.005",method="GET",path="/health"} 567.0
+http_request_duration_seconds_bucket{le="0.01",method="GET",path="/health"} 567.0
+http_request_duration_seconds_bucket{le="0.025",method="GET",path="/health"} 567.0
+http_request_duration_seconds_bucket{le="0.05",method="GET",path="/health"} 567.0
+http_request_duration_seconds_bucket{le="0.1",method="GET",path="/health"} 567.0
+http_request_duration_seconds_bucket{le="0.25",method="GET",path="/health"} 567.0
+http_request_duration_seconds_bucket{le="0.5",method="GET",path="/health"} 567.0
+http_request_duration_seconds_bucket{le="1.0",method="GET",path="/health"} 567.0
+http_request_duration_seconds_bucket{le="2.5",method="GET",path="/health"} 567.0
+http_request_duration_seconds_bucket{le="5.0",method="GET",path="/health"} 567.0
+http_request_duration_seconds_bucket{le="10.0",method="GET",path="/health"} 567.0
+http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/health"} 567.0
+http_request_duration_seconds_count{method="GET",path="/health"} 567.0
+http_request_duration_seconds_sum{method="GET",path="/health"} 0.5615589238295797
+http_request_duration_seconds_bucket{le="0.005",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_bucket{le="0.01",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_bucket{le="0.025",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_bucket{le="0.05",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_bucket{le="0.1",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_bucket{le="0.25",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_bucket{le="0.5",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_bucket{le="1.0",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_bucket{le="2.5",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_bucket{le="5.0",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_bucket{le="10.0",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_count{method="GET",path="/debug/error"} 2.0
+http_request_duration_seconds_sum{method="GET",path="/debug/error"} 0.00488495102035813
+http_request_duration_seconds_bucket{le="0.005",method="GET",path="/ready"} 2.0
+http_request_duration_seconds_bucket{le="0.01",method="GET",path="/ready"} 2.0
+http_request_duration_seconds_bucket{le="0.025",method="GET",path="/ready"} 3.0
+http_request_duration_seconds_bucket{le="0.05",method="GET",path="/ready"} 4.0
+http_request_duration_seconds_bucket{le="0.1",method="GET",path="/ready"} 4.0
+http_request_duration_seconds_bucket{le="0.25",method="GET",path="/ready"} 5.0
+http_request_duration_seconds_bucket{le="0.5",method="GET",path="/ready"} 6.0
+http_request_duration_seconds_bucket{le="1.0",method="GET",path="/ready"} 6.0
+http_request_duration_seconds_bucket{le="2.5",method="GET",path="/ready"} 6.0
+http_request_duration_seconds_bucket{le="5.0",method="GET",path="/ready"} 6.0
+http_request_duration_seconds_bucket{le="10.0",method="GET",path="/ready"} 7.0
+http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/ready"} 7.0
+http_request_duration_seconds_count{method="GET",path="/ready"} 7.0
+http_request_duration_seconds_sum{method="GET",path="/ready"} 8.057124998013023
+http_request_duration_seconds_bucket{le="0.005",method="POST",path="/api/items"} 0.0
+http_request_duration_seconds_bucket{le="0.01",method="POST",path="/api/items"} 0.0
+http_request_duration_seconds_bucket{le="0.025",method="POST",path="/api/items"} 0.0
+http_request_duration_seconds_bucket{le="0.05",method="POST",path="/api/items"} 0.0
+http_request_duration_seconds_bucket{le="0.1",method="POST",path="/api/items"} 1.0
+http_request_duration_seconds_bucket{le="0.25",method="POST",path="/api/items"} 1.0
+http_request_duration_seconds_bucket{le="0.5",method="POST",path="/api/items"} 1.0
+http_request_duration_seconds_bucket{le="1.0",method="POST",path="/api/items"} 1.0
+http_request_duration_seconds_bucket{le="2.5",method="POST",path="/api/items"} 1.0
+http_request_duration_seconds_bucket{le="5.0",method="POST",path="/api/items"} 1.0
+http_request_duration_seconds_bucket{le="10.0",method="POST",path="/api/items"} 1.0
+http_request_duration_seconds_bucket{le="+Inf",method="POST",path="/api/items"} 1.0
+http_request_duration_seconds_count{method="POST",path="/api/items"} 1.0
+http_request_duration_seconds_sum{method="POST",path="/api/items"} 0.0857037169917021
+http_request_duration_seconds_bucket{le="0.005",method="GET",path="/api/items/{item_id}"} 0.0
+http_request_duration_seconds_bucket{le="0.01",method="GET",path="/api/items/{item_id}"} 2.0
+http_request_duration_seconds_bucket{le="0.025",method="GET",path="/api/items/{item_id}"} 2.0
+http_request_duration_seconds_bucket{le="0.05",method="GET",path="/api/items/{item_id}"} 3.0
+http_request_duration_seconds_bucket{le="0.1",method="GET",path="/api/items/{item_id}"} 3.0
+http_request_duration_seconds_bucket{le="0.25",method="GET",path="/api/items/{item_id}"} 3.0
+http_request_duration_seconds_bucket{le="0.5",method="GET",path="/api/items/{item_id}"} 3.0
+http_request_duration_seconds_bucket{le="1.0",method="GET",path="/api/items/{item_id}"} 3.0
+http_request_duration_seconds_bucket{le="2.5",method="GET",path="/api/items/{item_id}"} 3.0
+http_request_duration_seconds_bucket{le="5.0",method="GET",path="/api/items/{item_id}"} 3.0
+http_request_duration_seconds_bucket{le="10.0",method="GET",path="/api/items/{item_id}"} 3.0
+http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/api/items/{item_id}"} 3.0
+http_request_duration_seconds_count{method="GET",path="/api/items/{item_id}"} 3.0
+http_request_duration_seconds_sum{method="GET",path="/api/items/{item_id}"} 0.05844036297639832
+http_request_duration_seconds_bucket{le="0.005",method="PUT",path="/api/items/{item_id}"} 0.0
+http_request_duration_seconds_bucket{le="0.01",method="PUT",path="/api/items/{item_id}"} 0.0
+http_request_duration_seconds_bucket{le="0.025",method="PUT",path="/api/items/{item_id}"} 0.0
+http_request_duration_seconds_bucket{le="0.05",method="PUT",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="0.1",method="PUT",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="0.25",method="PUT",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="0.5",method="PUT",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="1.0",method="PUT",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="2.5",method="PUT",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="5.0",method="PUT",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="10.0",method="PUT",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="+Inf",method="PUT",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_count{method="PUT",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_sum{method="PUT",path="/api/items/{item_id}"} 0.035720556013984606
+http_request_duration_seconds_bucket{le="0.005",method="GET",path="/api/items"} 0.0
+http_request_duration_seconds_bucket{le="0.01",method="GET",path="/api/items"} 1.0
+http_request_duration_seconds_bucket{le="0.025",method="GET",path="/api/items"} 2.0
+http_request_duration_seconds_bucket{le="0.05",method="GET",path="/api/items"} 3.0
+http_request_duration_seconds_bucket{le="0.1",method="GET",path="/api/items"} 3.0
+http_request_duration_seconds_bucket{le="0.25",method="GET",path="/api/items"} 3.0
+http_request_duration_seconds_bucket{le="0.5",method="GET",path="/api/items"} 3.0
+http_request_duration_seconds_bucket{le="1.0",method="GET",path="/api/items"} 3.0
+http_request_duration_seconds_bucket{le="2.5",method="GET",path="/api/items"} 3.0
+http_request_duration_seconds_bucket{le="5.0",method="GET",path="/api/items"} 3.0
+http_request_duration_seconds_bucket{le="10.0",method="GET",path="/api/items"} 3.0
+http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/api/items"} 3.0
+http_request_duration_seconds_count{method="GET",path="/api/items"} 3.0
+http_request_duration_seconds_sum{method="GET",path="/api/items"} 0.06396193700493313
+http_request_duration_seconds_bucket{le="0.005",method="DELETE",path="/api/items/{item_id}"} 0.0
+http_request_duration_seconds_bucket{le="0.01",method="DELETE",path="/api/items/{item_id}"} 0.0
+http_request_duration_seconds_bucket{le="0.025",method="DELETE",path="/api/items/{item_id}"} 0.0
+http_request_duration_seconds_bucket{le="0.05",method="DELETE",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="0.1",method="DELETE",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="0.25",method="DELETE",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="0.5",method="DELETE",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="1.0",method="DELETE",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="2.5",method="DELETE",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="5.0",method="DELETE",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="10.0",method="DELETE",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_bucket{le="+Inf",method="DELETE",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_count{method="DELETE",path="/api/items/{item_id}"} 1.0
+http_request_duration_seconds_sum{method="DELETE",path="/api/items/{item_id}"} 0.039216482982737944
+http_request_duration_seconds_bucket{le="0.005",method="POST",path="/auth/login"} 0.0
+http_request_duration_seconds_bucket{le="0.01",method="POST",path="/auth/login"} 0.0
+http_request_duration_seconds_bucket{le="0.025",method="POST",path="/auth/login"} 0.0
+http_request_duration_seconds_bucket{le="0.05",method="POST",path="/auth/login"} 0.0
+http_request_duration_seconds_bucket{le="0.1",method="POST",path="/auth/login"} 0.0
+http_request_duration_seconds_bucket{le="0.25",method="POST",path="/auth/login"} 0.0
+http_request_duration_seconds_bucket{le="0.5",method="POST",path="/auth/login"} 1.0
+http_request_duration_seconds_bucket{le="1.0",method="POST",path="/auth/login"} 1.0
+http_request_duration_seconds_bucket{le="2.5",method="POST",path="/auth/login"} 1.0
+http_request_duration_seconds_bucket{le="5.0",method="POST",path="/auth/login"} 1.0
+http_request_duration_seconds_bucket{le="10.0",method="POST",path="/auth/login"} 1.0
+http_request_duration_seconds_bucket{le="+Inf",method="POST",path="/auth/login"} 1.0
+http_request_duration_seconds_count{method="POST",path="/auth/login"} 1.0
+http_request_duration_seconds_sum{method="POST",path="/auth/login"} 0.4989712790120393
+http_request_duration_seconds_bucket{le="0.005",method="GET",path="/auth/me"} 0.0
+http_request_duration_seconds_bucket{le="0.01",method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_bucket{le="0.025",method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_bucket{le="0.05",method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_bucket{le="0.1",method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_bucket{le="0.25",method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_bucket{le="0.5",method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_bucket{le="1.0",method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_bucket{le="2.5",method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_bucket{le="5.0",method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_bucket{le="10.0",method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_count{method="GET",path="/auth/me"} 1.0
+http_request_duration_seconds_sum{method="GET",path="/auth/me"} 0.00983870099298656
+http_request_duration_seconds_bucket{le="0.005",method="GET",path="/debug/latency"} 0.0
+http_request_duration_seconds_bucket{le="0.01",method="GET",path="/debug/latency"} 0.0
+http_request_duration_seconds_bucket{le="0.025",method="GET",path="/debug/latency"} 0.0
+http_request_duration_seconds_bucket{le="0.05",method="GET",path="/debug/latency"} 0.0
+http_request_duration_seconds_bucket{le="0.1",method="GET",path="/debug/latency"} 0.0
+http_request_duration_seconds_bucket{le="0.25",method="GET",path="/debug/latency"} 1.0
+http_request_duration_seconds_bucket{le="0.5",method="GET",path="/debug/latency"} 1.0
+http_request_duration_seconds_bucket{le="1.0",method="GET",path="/debug/latency"} 1.0
+http_request_duration_seconds_bucket{le="2.5",method="GET",path="/debug/latency"} 1.0
+http_request_duration_seconds_bucket{le="5.0",method="GET",path="/debug/latency"} 1.0
+http_request_duration_seconds_bucket{le="10.0",method="GET",path="/debug/latency"} 1.0
+http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/debug/latency"} 1.0
+http_request_duration_seconds_count{method="GET",path="/debug/latency"} 1.0
+http_request_duration_seconds_sum{method="GET",path="/debug/latency"} 0.10362997400807217
+# HELP http_request_duration_seconds_created HTTP request latency in seconds.
+# TYPE http_request_duration_seconds_created gauge
+http_request_duration_seconds_created{method="GET",path="/health"} 1.796448431692369e+09
+http_request_duration_seconds_created{method="GET",path="/debug/error"} 1.7964484413075724e+09
+http_request_duration_seconds_created{method="GET",path="/ready"} 1.7964491736364176e+09
+http_request_duration_seconds_created{method="POST",path="/api/items"} 1.796449181634831e+09
+http_request_duration_seconds_created{method="GET",path="/api/items/{item_id}"} 1.796449183097137e+09
+http_request_duration_seconds_created{method="PUT",path="/api/items/{item_id}"} 1.7964491842437978e+09
+http_request_duration_seconds_created{method="GET",path="/api/items"} 1.796449185586001e+09
+http_request_duration_seconds_created{method="DELETE",path="/api/items/{item_id}"} 1.7964491867175663e+09
+http_request_duration_seconds_created{method="POST",path="/auth/login"} 1.7964491948209796e+09
+http_request_duration_seconds_created{method="GET",path="/auth/me"} 1.7964491961098855e+09
+http_request_duration_seconds_created{method="GET",path="/debug/latency"} 1.7964492040692396e+09
+# HELP sentinel_db_up 1 if the database is reachable, else 0.
+# TYPE sentinel_db_up gauge
+sentinel_db_up 1.0
+# HELP sentinel_app_info Static application metadata.
+# TYPE sentinel_app_info gauge
+sentinel_app_info{environment="local",version="0.1.0"} 1.0
+

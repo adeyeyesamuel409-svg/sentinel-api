@@ -1,0 +1,11 @@
+﻿{
+    "scenario":  "db-outage",
+    "started_at":  "2026-12-06T07:20:19.7349398Z",
+    "finished_at":  "2026-12-06T07:22:01.4826913Z",
+    "duration_seconds":  101.7,
+    "alert_fired":  "DatabaseNotReady",
+    "alert_elapsed_seconds":  45.1,
+    "alert_resolved":  true,
+    "recovered":  true,
+    "evidence_dir":  "C:\\Users\\SAdey\\sentinel-api\\docs\\incidents\\evidence\\db-outage-20261206-012019"
+}

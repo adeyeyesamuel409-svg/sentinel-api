@@ -1,0 +1,5 @@
+﻿2026-12-06T06:45:54.3648130Z scenario=app-down started
+2026-12-06T06:45:55.5760390Z stopping app
+2026-12-06T06:47:24.0442049Z starting app
+2026-12-06T06:47:28.2949564Z readiness recovered: True
+2026-12-06T06:47:28.3556937Z ensuring db and app are running

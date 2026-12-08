@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pydantic-settings
+PyJWT
+bcrypt
+python-multipart
+python-json-logger
