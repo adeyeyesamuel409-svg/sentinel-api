@@ -285,6 +285,8 @@ notes, and evidence layout.
 
 ## Deployment (Phase 6)
 
+![Sentinel API - AWS architecture](docs/images/aws-architecture.png)
+
 The same image runs on AWS: CloudFormation builds a dedicated VPC (public
 ALB/Fargate subnets, private RDS subnets), RDS Postgres 16, ECR, two Fargate
 tasks behind an ALB that health-checks `/ready`, SSM-injected secrets,

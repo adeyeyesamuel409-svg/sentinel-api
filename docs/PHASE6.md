@@ -9,6 +9,11 @@ is unchanged — only where it runs is different.
 > [`deploy/evidence/`](deploy/evidence/); teardown returns the account to its
 > pre-Phase-6 state.
 
+![Sentinel API - AWS architecture](images/aws-architecture.png)
+
+*Diagram as code: [`scripts/architecture.py`](../scripts/architecture.py)
+(`pip install diagrams` + Graphviz → `python scripts/architecture.py`).*
+
 ## Architecture
 
 ```
