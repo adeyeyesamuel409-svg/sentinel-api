@@ -304,6 +304,40 @@ Prerequisites: Docker Desktop running, AWS CLI configured for `us-east-1`.
 Every successful deploy runs 12 smoke tests against the ALB URL and writes
 proof to `docs/deploy/evidence/<timestamp>/`.
 
+### Deployment evidence
+
+Console captures from the live stack (deployed 2026-12-07 in `us-east-1`,
+torn down after capture); machine-readable deploy proof lives in
+[`docs/deploy/evidence/`](docs/deploy/evidence/).
+
+**CloudFormation — both stacks `CREATE_COMPLETE`: `sentinel-infra`
+(network and data layer) and `sentinel-app` (compute layer)**
+
+![CloudFormation console: sentinel-app and sentinel-infra stacks both in CREATE_COMPLETE state](docs/images/evidence/cloudformation-stacks.png)
+
+**ECS — `sentinel-cluster` active with 1 service and 2 Fargate tasks
+running, Container Insights enabled**
+
+![ECS console: sentinel-cluster overview showing 1 active service, 2 running tasks, Container Insights enabled](docs/images/evidence/ecs-cluster.png)
+
+**Load balancer — `sentinel-alb` Active, internet-facing, across
+2 Availability Zones**
+
+![EC2 console: sentinel-alb in Active state, application type, internet-facing, spanning 2 Availability Zones](docs/images/evidence/alb-active.png)
+
+**RDS — PostgreSQL instance `Available` in `us-east-1a`**
+
+![RDS console: sentinel-infra-database instance Available, engine PostgreSQL, in us-east-1a](docs/images/evidence/rds-postgres.png)
+
+**CloudWatch — all five project alarms in `OK` state** (CPU, memory,
+unhealthy hosts, 5xx, p95 latency)
+
+![CloudWatch console: five sentinel alarms (cpu-high, memory-high, unhealthy-hosts, target-5xx, latency-p95) all in OK state](docs/images/evidence/cloudwatch-alarms.png)
+
+**Logs — one CloudWatch log stream per running task**
+
+![CloudWatch console: two sentinel/app log streams, one per Fargate task](docs/images/evidence/cloudwatch-log-streams.png)
+
 ## Endpoints
 
 | Method | Path | Auth | Purpose |
