@@ -1,7 +1,7 @@
 # Sentinel API
 
 A small, security-first FastAPI service built as a hands-on cloud/devops portfolio
-project. It is designed to be **observed, secured, deliberately broken, and fixed** —
+project. It is designed to be **observed, secured, deliberately broken, and fixed** 
 with metrics, logs, alerts, and incident reports as evidence.
 
 > Status: Phase 0 (scaffold), Phase 1 (security baseline), Phase 2 (monitoring),
