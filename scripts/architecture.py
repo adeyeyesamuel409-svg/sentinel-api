@@ -42,7 +42,7 @@ graph_attr = {
     "ranksep": "0.85",
     "pad": "0.35",
     "dpi": "150",
-    "label": "sentinel-api  ·  Phase 6  ·  AWS us-east-1",
+    "label": "sentinel-api",
     "labelloc": "t",
     "labeljust": "l",
     "fontcolor": DARK,
