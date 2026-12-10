@@ -334,9 +334,10 @@ unhealthy hosts, 5xx, p95 latency)
 
 ![CloudWatch console: five sentinel alarms (cpu-high, memory-high, unhealthy-hosts, target-5xx, latency-p95) all in OK state](docs/images/evidence/cloudwatch-alarms.png)
 
-**Logs — one CloudWatch log stream per running task**
+**Logs — structured JSON events in CloudWatch: one line per request,
+expandable to show `request_id`, `level`, `status`, `duration_ms`**
 
-![CloudWatch console: two sentinel/app log streams, one per Fargate task](docs/images/evidence/cloudwatch-log-streams.png)
+![CloudWatch log events for sentinel-api: JSON lines including request_id trace-error-demo, with one row expanded to show method, path, status, level, and duration_ms](docs/images/evidence/cloudwatch-log-events.png)
 
 ## Endpoints
 
@@ -420,7 +421,8 @@ requirements.weak.txt original unpinned deps (Phase 0 snapshot)
 - `SECRET_KEY` and the demo password are development-only values.
 - `requirements.weak.txt` and the `sentinel-api:before` image tag preserve the
   Phase 0 state solely so the "before" scans are reproducible.
-- Debug endpoints stay gated behind `DEBUG=true`; set it to `false` outside demos.
+- Debug endpoints stay gated behind `DEBUG=true`; with `DEBUG=false`,
+  `/debug/*` returns 404 — keep it `false` outside demos.
 - Grafana's `admin`/`admin` login and the `observability` profile are local/dev-only;
   do not expose these ports publicly.
 - Loki has no authentication in this local setup. Keep port `3100` and the
@@ -431,7 +433,6 @@ requirements.weak.txt original unpinned deps (Phase 0 snapshot)
   `memory-pressure` stop or OOM the app; do not run them against a shared stack.
 - Captured evidence can contain request IDs, local IPs, and container metadata.
   Review it before publishing screenshots or reports.
-- Keep `DEBUG=true` only for demos; with `DEBUG=false`, `/debug/*` returns 404.
 - The Phase 6 AWS stack costs ~$47/mo while running (ALB + 2 Fargate tasks +
   RDS). Tear it down with `.\scripts\teardown.ps1` when you are not demoing it.
 - AWS secrets live in SSM SecureString parameters (`/sentinel/api/*`); never
