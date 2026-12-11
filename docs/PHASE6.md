@@ -129,7 +129,7 @@ policy keeps the last 10 images).
 First run: ~20 minutes (RDS provisioning dominates). Later runs: ~5 minutes.
 
 On success it prints the ALB URL and writes evidence to
-`docs/deploy/evidence/<timestamp>/`. Every run ends with 12 smoke tests:
+`docs/deploy/evidence/<timestamp>/`. Every run ends with 11 smoke tests:
 
 | Test | Proves |
 |---|---|

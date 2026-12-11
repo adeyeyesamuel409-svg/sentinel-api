@@ -301,7 +301,7 @@ architecture, costs (~$47/mo while running), and debugging notes:
 ```
 
 Prerequisites: Docker Desktop running, AWS CLI configured for `us-east-1`.
-Every successful deploy runs 12 smoke tests against the ALB URL and writes
+Every successful deploy runs 11 smoke tests against the ALB URL and writes
 proof to `docs/deploy/evidence/<timestamp>/`.
 
 ### Deployment evidence
@@ -439,3 +439,7 @@ requirements.weak.txt original unpinned deps (Phase 0 snapshot)
   print them, and run teardown (without `-KeepSecrets`) when finished.
 - The ALB is HTTP-only in this phase; put TLS (ACM) in front before any real
   traffic. Grafana/Loki/Prometheus ports stay local-only as before.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
